@@ -1,3 +1,14 @@
 [gd_scene format=3 uid="uid://duas1u5wbctrq"]
 
+[ext_resource type="PackedScene" uid="uid://drcnjulvdup1e" path="res://scenes/farm_buttons.tscn" id="1_r241b"]
+[ext_resource type="PackedScene" uid="uid://gxnhybqur8xh" path="res://scenes/farm_land.tscn" id="2_wc6rk"]
+
 [node name="FarmingMain" type="Node2D" unique_id=224028941]
+
+[node name="Farm Buttons" parent="." unique_id=531857020 instance=ExtResource("1_r241b")]
+
+[node name="FarmLand" parent="." unique_id=1445617048 instance=ExtResource("2_wc6rk")]
+position = Vector2(528, 582)
+
+[node name="FarmLand2" parent="." unique_id=909733984 instance=ExtResource("2_wc6rk")]
+position = Vector2(624, 585)

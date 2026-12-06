@@ -15,6 +15,9 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1ptfn"]
+size = Vector2(14, 14)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_p4lod"]
 atlas = ExtResource("1_8t6kq")
 region = Rect2(0, 48, 16, 16)
@@ -132,12 +135,12 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_b5q40")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"leek",
 "speed": 5.0
 }, {
 "frames": [],
-"loop": 1,
+"loop": 0,
 "name": &"none",
 "speed": 5.0
 }, {
@@ -160,7 +163,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_50vdo")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"onion",
 "speed": 5.0
 }, {
@@ -183,7 +186,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_nrgwk")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"potato",
 "speed": 5.0
 }, {
@@ -206,29 +209,43 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_q8c4r")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"strawberry",
 "speed": 5.0
 }]
 
 [node name="FarmLand" type="StaticBody2D" unique_id=1445617048]
+input_pickable = true
 script = ExtResource("1_so3p6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=159037256]
-scale = Vector2(0.125, 0.125)
+scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_1ptfn")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1921083907]
+scale = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_1ptfn")
+
 [node name="Plant" type="AnimatedSprite2D" parent="." unique_id=296302655]
-position = Vector2(0, -4)
+position = Vector2(2, -11)
+scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_p3vtu")
 animation = &"potato"
-frame = 5
-frame_progress = 0.3237699
+autoplay = "none"
 
 [node name="LeekTimer" type="Timer" parent="." unique_id=1242678325]
+wait_time = 5.0
+one_shot = true
 
 [node name="OnionTimer" type="Timer" parent="." unique_id=1011860701]
 wait_time = 5.0
+one_shot = true
 
 [node name="StrawberryTimer" type="Timer" parent="." unique_id=722614046]
 wait_time = 5.0
+one_shot = true
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="timeout" from="LeekTimer" to="." method="_on_leek_timer_timeout"]
+[connection signal="timeout" from="OnionTimer" to="." method="_on_onion_timer_timeout"]
+[connection signal="timeout" from="StrawberryTimer" to="." method="_on_strawberry_timer_timeout"]
