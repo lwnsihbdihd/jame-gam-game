@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://drcnjulvdup1e"]
 
 [ext_resource type="PackedScene" uid="uid://baqrdrtb6qpu5" path="res://scenes/crop_select.tscn" id="1_qxj0q"]
+[ext_resource type="PackedScene" uid="uid://bdyv07b1l0khh" path="res://scenes/enable_sell.tscn" id="2_5uxkj"]
+[ext_resource type="PackedScene" uid="uid://d3mfkb0hrfj3j" path="res://scenes/money.tscn" id="3_8j444"]
 
-[node name="Farm Buttons" type="CanvasLayer" unique_id=531857020]
+[node name="Farm UI" type="CanvasLayer" unique_id=531857020]
 
 [node name="Leek" parent="." unique_id=769296183 instance=ExtResource("1_qxj0q")]
 offset_left = 977.0
@@ -25,3 +27,11 @@ offset_right = 1108.0
 offset_bottom = 647.0
 crop_type = 3
 crop_name = "Strawberry"
+
+[node name="EnableSell" parent="." unique_id=1343650411 instance=ExtResource("2_5uxkj")]
+offset_left = 1114.0
+offset_top = 3.0
+offset_right = 1149.0
+offset_bottom = 34.0
+
+[node name="Money" parent="." unique_id=218671454 instance=ExtResource("3_8j444")]
