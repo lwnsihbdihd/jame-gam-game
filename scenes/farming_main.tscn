@@ -2,15 +2,18 @@
 
 [ext_resource type="PackedScene" uid="uid://drcnjulvdup1e" path="res://scenes/farm_ui.tscn" id="1_r241b"]
 [ext_resource type="Script" uid="uid://3vm2ts3k0kpx" path="res://scripts/farming_main.gd" id="1_wc6rk"]
-[ext_resource type="PackedScene" uid="uid://gxnhybqur8xh" path="res://scenes/farm_land.tscn" id="2_wc6rk"]
+[ext_resource type="PackedScene" uid="uid://d0bdjy87ga5vn" path="res://scenes/farm_grid.tscn" id="4_s6qqj"]
 
 [node name="FarmingMain" type="Node2D" unique_id=224028941]
 script = ExtResource("1_wc6rk")
 
 [node name="Farm UI" parent="." unique_id=531857020 instance=ExtResource("1_r241b")]
 
-[node name="FarmLand" parent="." unique_id=1445617048 instance=ExtResource("2_wc6rk")]
-position = Vector2(528, 582)
+[node name="PassiveGain" type="Timer" parent="." unique_id=390623449]
+wait_time = 10.0
+one_shot = true
+autostart = true
 
-[node name="FarmLand2" parent="." unique_id=909733984 instance=ExtResource("2_wc6rk")]
-position = Vector2(624, 585)
+[node name="FarmGrid" parent="." unique_id=660727257 instance=ExtResource("4_s6qqj")]
+
+[connection signal="timeout" from="PassiveGain" to="." method="_on_passive_gain_timeout"]
