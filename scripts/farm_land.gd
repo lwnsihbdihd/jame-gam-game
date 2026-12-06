@@ -7,6 +7,8 @@ var plant_growing = false
 var plant_grown = false
 var plot_empty = false
 
+var is_watered = true
+
 func _ready() -> void:
 	plot_empty = true
 	$Plant.hide()
@@ -18,10 +20,12 @@ func _process(delta: float) -> void:
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int):
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-			if not Global.sell:
+			if Global.farm_action == "None":
 				_plant()
-			else:
+			elif Global.farm_action == "Sell":
 				_sell()
+			else:
+				print("Invalid action selected")
 
 #seperated click actions to make code more readable
 func _plant():
@@ -94,7 +98,8 @@ func _on_leek_timer_timeout() -> void:
 	print("Leek timeout")
 	var leek_plant = $Plant
 	if leek_plant.frame <= 4:
-		leek_plant.frame += 1
+		if is_watered:
+			leek_plant.frame += 1
 		$LeekTimer.start()
 	elif leek_plant.frame == 5:
 		plant_grown = true
@@ -105,7 +110,8 @@ func _on_onion_timer_timeout() -> void:
 	print("Leek timeout")
 	var onion_plant = $Plant
 	if onion_plant.frame <= 4:
-		onion_plant.frame += 1
+		if is_watered:
+			onion_plant.frame += 1
 		$OnionTimer.start()
 	elif onion_plant.frame == 5:
 		plant_grown = true
@@ -115,7 +121,8 @@ func _on_strawberry_timer_timeout() -> void:
 	print("Leek timeout")
 	var strawberry_plant = $Plant
 	if strawberry_plant.frame <= 4:
-		strawberry_plant.frame += 1
+		if is_watered:
+			strawberry_plant.frame += 1
 		$StrawberryTimer.start()
 	elif strawberry_plant.frame == 5:
 		plant_grown = true

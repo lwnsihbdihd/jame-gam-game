@@ -1,7 +1,7 @@
 extends Node
 
 var plant_selected = 1
-var sell = false
+var farm_action = "None"
 
 var money = 0
 

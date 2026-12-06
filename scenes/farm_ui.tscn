@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://drcnjulvdup1e"]
 
 [ext_resource type="PackedScene" uid="uid://baqrdrtb6qpu5" path="res://scenes/crop_select.tscn" id="1_qxj0q"]
-[ext_resource type="PackedScene" uid="uid://bdyv07b1l0khh" path="res://scenes/enable_sell.tscn" id="2_5uxkj"]
+[ext_resource type="PackedScene" uid="uid://bdyv07b1l0khh" path="res://scenes/enable_farm_action.tscn" id="2_5uxkj"]
 [ext_resource type="PackedScene" uid="uid://d3mfkb0hrfj3j" path="res://scenes/money.tscn" id="3_8j444"]
 
 [node name="Farm UI" type="CanvasLayer" unique_id=531857020]
@@ -33,5 +33,7 @@ offset_left = 1114.0
 offset_top = 3.0
 offset_right = 1149.0
 offset_bottom = 34.0
+action = "Sell"
+action_name = "Sell"
 
 [node name="Money" parent="." unique_id=218671454 instance=ExtResource("3_8j444")]
