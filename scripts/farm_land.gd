@@ -46,6 +46,7 @@ func _on_leek_timer_timeout() -> void:
 		$LeekTimer.start()
 	elif leek_plant == 6:
 		plant_grown = true
+		plant_growing = false
 
 
 func _on_onion_timer_timeout() -> void:
@@ -56,6 +57,7 @@ func _on_onion_timer_timeout() -> void:
 		$OnionTimer.start()
 	elif onion_plant == 6:
 		plant_grown = true
+		plant_growing = false
 
 func _on_strawberry_timer_timeout() -> void:
 	print("Leek timeout")
@@ -65,3 +67,4 @@ func _on_strawberry_timer_timeout() -> void:
 		$StrawberryTimer.start()
 	elif strawberry_plant == 6:
 		plant_grown = true
+		plant_growing = false

@@ -4,8 +4,24 @@
 
 [node name="Farm Buttons" type="CanvasLayer" unique_id=531857020]
 
-[node name="CropSelect" parent="." unique_id=769296183 instance=ExtResource("1_qxj0q")]
-offset_left = 1086.0
-offset_top = 585.0
-offset_right = 1150.0
-offset_bottom = 649.0
+[node name="Leek" parent="." unique_id=769296183 instance=ExtResource("1_qxj0q")]
+offset_left = 977.0
+offset_top = 583.0
+offset_right = 1041.0
+offset_bottom = 647.0
+
+[node name="Onion" parent="." unique_id=777354743 instance=ExtResource("1_qxj0q")]
+offset_left = 911.0
+offset_top = 583.0
+offset_right = 975.0
+offset_bottom = 647.0
+crop_type = 2
+crop_name = "Onion"
+
+[node name="Strawberry" parent="." unique_id=1132931734 instance=ExtResource("1_qxj0q")]
+offset_left = 1044.0
+offset_top = 583.0
+offset_right = 1108.0
+offset_bottom = 647.0
+crop_type = 3
+crop_name = "Strawberry"
