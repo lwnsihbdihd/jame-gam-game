@@ -9,6 +9,9 @@ animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("1_p4lod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_p4lod")
 }],
 "loop": 1,
 "name": &"default",

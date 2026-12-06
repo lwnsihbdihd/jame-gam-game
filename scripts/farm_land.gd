@@ -8,6 +8,7 @@ var plant_grown = false
 var plot_empty = false
 
 var is_watered = true
+var num_water_missed = 0
 
 func _ready() -> void:
 	plot_empty = true
@@ -16,6 +17,14 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if not plant_growing:
 		plant = Global.plant_selected
+		
+		#switches ground texture from dry to wet
+	if is_watered:
+		$AnimatedSprite2D.frame = 1
+		print($AnimatedSprite2D.frame)
+	else:
+		$AnimatedSprite2D.frame = 0
+		print($AnimatedSprite2D.frame)
 
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int):
 	if event is InputEventMouseButton:
@@ -24,6 +33,8 @@ func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int):
 				_plant()
 			elif Global.farm_action == "Sell":
 				_sell()
+			elif Global.farm_action == "Water":
+				_water()
 			else:
 				print("Invalid action selected")
 
@@ -90,21 +101,24 @@ func _sell():
 		print("You harvested to early for anything")
 	$Plant.hide()
 	plot_empty = true
-	
-	
 
-#This causes the plants to grow when timers finish
+func _water():
+	is_watered = true
+
+#These cause the plants to grow when timers finish
 func _on_leek_timer_timeout() -> void:
 	print("Leek timeout")
 	var leek_plant = $Plant
 	if leek_plant.frame <= 4:
 		if is_watered:
 			leek_plant.frame += 1
+			is_watered = false
+		else:
+			num_water_missed += 1
 		$LeekTimer.start()
 	elif leek_plant.frame == 5:
 		plant_grown = true
 		plant_growing = false
-
 
 func _on_onion_timer_timeout() -> void:
 	print("Leek timeout")
@@ -112,6 +126,9 @@ func _on_onion_timer_timeout() -> void:
 	if onion_plant.frame <= 4:
 		if is_watered:
 			onion_plant.frame += 1
+			is_watered = false
+		else:
+			num_water_missed += 1
 		$OnionTimer.start()
 	elif onion_plant.frame == 5:
 		plant_grown = true
@@ -123,6 +140,9 @@ func _on_strawberry_timer_timeout() -> void:
 	if strawberry_plant.frame <= 4:
 		if is_watered:
 			strawberry_plant.frame += 1
+			is_watered = false
+		else:
+			num_water_missed += 1
 		$StrawberryTimer.start()
 	elif strawberry_plant.frame == 5:
 		plant_grown = true

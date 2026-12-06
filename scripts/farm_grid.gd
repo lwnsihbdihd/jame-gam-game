@@ -1,7 +1,7 @@
 extends Node2D
 
-var grid_width = 3
-var grid_height = 2
+var grid_width = 1
+var grid_height = 1
 var tile_size = 64
 
 var plot_path = preload("res://scenes/farm_land.tscn")

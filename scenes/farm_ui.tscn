@@ -33,7 +33,17 @@ offset_left = 1114.0
 offset_top = 3.0
 offset_right = 1149.0
 offset_bottom = 34.0
+text = ""
 action = "Sell"
 action_name = "Sell"
+
+[node name="EnableWatering" parent="." unique_id=1507273002 instance=ExtResource("2_5uxkj")]
+offset_left = 989.0
+offset_top = 2.0
+offset_right = 1024.0
+offset_bottom = 33.0
+text = ""
+action = "Water"
+action_name = "Water"
 
 [node name="Money" parent="." unique_id=218671454 instance=ExtResource("3_8j444")]
