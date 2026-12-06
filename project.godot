@@ -14,6 +14,10 @@ config/name="jame-gam-game"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Global="*uid://wiaqlxufc5ly"
+
 [display]
 
 window/stretch/mode="canvas_items"
@@ -30,4 +34,5 @@ version_control/autoload_on_startup=true
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"

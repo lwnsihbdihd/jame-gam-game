@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://drcnjulvdup1e"]
+
+[ext_resource type="PackedScene" uid="uid://baqrdrtb6qpu5" path="res://scenes/crop_select.tscn" id="1_qxj0q"]
+
+[node name="Farm Buttons" type="CanvasLayer" unique_id=531857020]
+
+[node name="CropSelect" parent="." unique_id=769296183 instance=ExtResource("1_qxj0q")]
+offset_left = 1086.0
+offset_top = 585.0
+offset_right = 1150.0
+offset_bottom = 649.0

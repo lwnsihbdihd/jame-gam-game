@@ -1,0 +1,234 @@
+[gd_scene format=3 uid="uid://gxnhybqur8xh"]
+
+[ext_resource type="Texture2D" uid="uid://bmmakpfmfee5s" path="res://assets/images/farm/Spring Crops.png" id="1_8t6kq"]
+[ext_resource type="Texture2D" uid="uid://c0at34ssir2p5" path="res://icon.svg" id="1_p4lod"]
+[ext_resource type="Script" uid="uid://bx562ahak38wc" path="res://scripts/farm_land.gd" id="1_so3p6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1ptfn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_p4lod")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4lod"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_so3p6"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e278s"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n2rv6"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(48, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ljht"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(64, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b5q40"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(80, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0v2vs"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(0, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktamn"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(16, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yaamt"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(32, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l65st"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(48, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68710"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(64, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_50vdo"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(80, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgyq2"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(32, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3vmp"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(16, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l7qf6"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(48, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnedi"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(64, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7ivk"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(80, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nrgwk"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(96, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8crev"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g5r5b"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6k3b4"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4spj"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r41qy"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q8c4r"]
+atlas = ExtResource("1_8t6kq")
+region = Rect2(80, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p3vtu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4lod")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_so3p6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e278s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n2rv6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ljht")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b5q40")
+}],
+"loop": 1,
+"name": &"leek",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"none",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0v2vs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ktamn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yaamt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l65st")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68710")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_50vdo")
+}],
+"loop": 1,
+"name": &"onion",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgyq2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3vmp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l7qf6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnedi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j7ivk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nrgwk")
+}],
+"loop": 1,
+"name": &"potato",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8crev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g5r5b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6k3b4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4spj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r41qy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q8c4r")
+}],
+"loop": 1,
+"name": &"strawberry",
+"speed": 5.0
+}]
+
+[node name="FarmLand" type="StaticBody2D" unique_id=1445617048]
+script = ExtResource("1_so3p6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=159037256]
+scale = Vector2(0.125, 0.125)
+sprite_frames = SubResource("SpriteFrames_1ptfn")
+
+[node name="Plant" type="AnimatedSprite2D" parent="." unique_id=296302655]
+position = Vector2(0, -4)
+sprite_frames = SubResource("SpriteFrames_p3vtu")
+animation = &"potato"
+frame = 5
+frame_progress = 0.3237699
+
+[node name="LeekTimer" type="Timer" parent="." unique_id=1242678325]
+
+[node name="OnionTimer" type="Timer" parent="." unique_id=1011860701]
+wait_time = 5.0
+
+[node name="StrawberryTimer" type="Timer" parent="." unique_id=722614046]
+wait_time = 5.0
