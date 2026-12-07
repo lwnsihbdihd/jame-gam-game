@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://db8b42o4ci6xj"]
+
+[ext_resource type="Texture2D" uid="uid://npsbeoiprxuu" path="res://assets/images/chess/rook_black.png" id="1_isffj"]
+[ext_resource type="Script" uid="uid://d2fxu3s5skrhj" path="res://scripts/game_piece.gd" id="1_jh4vf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_isffj"]
+size = Vector2(16, 16)
+
+[node name="Black Rook" type="Node2D" unique_id=1259782400]
+script = ExtResource("1_jh4vf")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2011686776]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1277529294]
+shape = SubResource("RectangleShape2D_isffj")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1073669433]
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("1_isffj")
+offset = Vector2(0, -8)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_input_event"]

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://do1kyj486g7l2"]
+
+[ext_resource type="Texture2D" uid="uid://bjrdh14rfk800" path="res://assets/images/chess/king_white.png" id="1_3lo5n"]
+[ext_resource type="Script" uid="uid://d2fxu3s5skrhj" path="res://scripts/game_piece.gd" id="1_v1xtg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3lo5n"]
+size = Vector2(16, 16)
+
+[node name="White King" type="Node2D" unique_id=591060300]
+script = ExtResource("1_v1xtg")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=293460618]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=19132717]
+shape = SubResource("RectangleShape2D_3lo5n")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=597240244]
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("1_3lo5n")
+offset = Vector2(0, -12)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_input_event"]

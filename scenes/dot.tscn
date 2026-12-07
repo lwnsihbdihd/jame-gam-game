@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://niaglgb7iloi"]
+
+[ext_resource type="Script" uid="uid://scm3wknysq0n" path="res://scripts/dot.gd" id="1_1c7to"]
+[ext_resource type="Texture2D" uid="uid://b8umchex5wdtp" path="res://assets/images/chess/dot.png" id="1_c4igg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c4igg"]
+size = Vector2(16, 16)
+
+[node name="Dot" type="Node2D" unique_id=72842978]
+script = ExtResource("1_1c7to")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1711715614]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=234302639]
+shape = SubResource("RectangleShape2D_c4igg")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=183285249]
+texture = ExtResource("1_c4igg")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_entered"]
+[connection signal="input_event" from="Area2D" to="." method="_on_input_event"]

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bi1hav0dq1i30"]
+
+[ext_resource type="Texture2D" uid="uid://bihasuti2jctp" path="res://assets/images/chess/bishop_black.png" id="1_8nriu"]
+[ext_resource type="Script" uid="uid://d2fxu3s5skrhj" path="res://scripts/game_piece.gd" id="1_j6ody"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8nriu"]
+size = Vector2(16, 16)
+
+[node name="Black Bishop" type="Node2D" unique_id=597428548]
+script = ExtResource("1_j6ody")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1762474897]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1064036325]
+shape = SubResource("RectangleShape2D_8nriu")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1411888191]
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("1_8nriu")
+offset = Vector2(0, -11)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_input_event"]

@@ -1,0 +1,189 @@
+[gd_scene format=3 uid="uid://wicvgbvnhn7a"]
+
+[ext_resource type="Script" uid="uid://brgra0u8kv308" path="res://scripts/chess.gd" id="1_mfmjd"]
+[ext_resource type="PackedScene" uid="uid://do1kyj486g7l2" path="res://scenes/white_king.tscn" id="2_8v506"]
+[ext_resource type="Texture2D" uid="uid://dvggo0e5dv62o" path="res://assets/images/chess/Chess_Board_3.png" id="2_mfmjd"]
+[ext_resource type="PackedScene" uid="uid://1etqbasfjfyc" path="res://scenes/white_queen.tscn" id="2_y3qqd"]
+[ext_resource type="PackedScene" uid="uid://bgbxp8ym1wm80" path="res://scenes/white_bishop.tscn" id="4_mfmjd"]
+[ext_resource type="PackedScene" uid="uid://bmixfg4d10rcp" path="res://scenes/white_knight.tscn" id="5_7bei8"]
+[ext_resource type="PackedScene" uid="uid://uhyuipmtpfag" path="res://scenes/white_rook.tscn" id="6_bcoyh"]
+[ext_resource type="PackedScene" uid="uid://dw0atb4civstq" path="res://scenes/white_pawn.tscn" id="7_0uxk4"]
+[ext_resource type="PackedScene" uid="uid://bcrx6cb33tgnt" path="res://scenes/black_queen.tscn" id="8_u46lk"]
+[ext_resource type="PackedScene" uid="uid://bimblrp4bfjd6" path="res://scenes/black_king.tscn" id="9_161ya"]
+[ext_resource type="PackedScene" uid="uid://bi1hav0dq1i30" path="res://scenes/black_bishop.tscn" id="10_a1b85"]
+[ext_resource type="PackedScene" uid="uid://1vwm1flwtm1j" path="res://scenes/black_knight.tscn" id="11_n2xhk"]
+[ext_resource type="PackedScene" uid="uid://db8b42o4ci6xj" path="res://scenes/black_rook.tscn" id="12_5ob2p"]
+[ext_resource type="PackedScene" uid="uid://dkdkl7imo5xql" path="res://scenes/black_pawn.tscn" id="13_jcfce"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ujbg4"]
+size = Vector2(128, 128)
+
+[node name="Chess Board" type="Node2D" unique_id=1287348451]
+script = ExtResource("1_mfmjd")
+
+[node name="Board" type="Area2D" parent="." unique_id=215661709]
+z_index = -999
+
+[node name="Sprite" type="Sprite2D" parent="Board" unique_id=449014965]
+texture = ExtResource("2_mfmjd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Board" unique_id=572763932]
+shape = SubResource("RectangleShape2D_ujbg4")
+
+[node name="White Pieces" type="Node2D" parent="." unique_id=1107503271]
+
+[node name="Pawns" type="Node2D" parent="White Pieces" unique_id=452724338 groups=["Game Piece", "Pawn"]]
+
+[node name="White Pawn" parent="White Pieces/Pawns" unique_id=1126868638 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(-56, 40)
+
+[node name="White Pawn2" parent="White Pieces/Pawns" unique_id=525418709 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(-40, 40)
+
+[node name="White Pawn3" parent="White Pieces/Pawns" unique_id=1997137911 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(-24, 40)
+
+[node name="White Pawn4" parent="White Pieces/Pawns" unique_id=1772584370 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(-8, 40)
+
+[node name="White Pawn5" parent="White Pieces/Pawns" unique_id=696912299 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(8, 8)
+
+[node name="White Pawn6" parent="White Pieces/Pawns" unique_id=1905034749 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(24, 40)
+
+[node name="White Pawn7" parent="White Pieces/Pawns" unique_id=1864484991 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(40, 40)
+
+[node name="White Pawn8" parent="White Pieces/Pawns" unique_id=1066642031 instance=ExtResource("7_0uxk4")]
+z_index = 7
+position = Vector2(56, 40)
+
+[node name="Queens" type="Node2D" parent="White Pieces" unique_id=406392619 groups=["Game Piece", "Queen"]]
+
+[node name="White Queen" parent="White Pieces/Queens" unique_id=632591433 instance=ExtResource("2_y3qqd")]
+z_index = 8
+position = Vector2(-8, 56)
+
+[node name="Bishops" type="Node2D" parent="White Pieces" unique_id=90398955 groups=["Bishop", "Game Piece"]]
+
+[node name="White Bishop" parent="White Pieces/Bishops" unique_id=597428548 instance=ExtResource("4_mfmjd")]
+z_index = 8
+position = Vector2(-40, 56)
+
+[node name="White Bishop2" parent="White Pieces/Bishops" unique_id=254224530 instance=ExtResource("4_mfmjd")]
+z_index = 8
+position = Vector2(40, 56)
+
+[node name="Knights" type="Node2D" parent="White Pieces" unique_id=1371644397 groups=["Game Piece", "Knight"]]
+
+[node name="White Knight" parent="White Pieces/Knights" unique_id=770229425 instance=ExtResource("5_7bei8")]
+z_index = 8
+position = Vector2(-24, 56)
+
+[node name="White Knight2" parent="White Pieces/Knights" unique_id=1269008988 instance=ExtResource("5_7bei8")]
+z_index = 8
+position = Vector2(24, 56)
+
+[node name="Rooks" type="Node2D" parent="White Pieces" unique_id=746229335 groups=["Game Piece", "Rook"]]
+
+[node name="White Rook" parent="White Pieces/Rooks" unique_id=1259782400 instance=ExtResource("6_bcoyh")]
+z_index = 8
+position = Vector2(-56, 56)
+
+[node name="White Rook2" parent="White Pieces/Rooks" unique_id=1926026264 instance=ExtResource("6_bcoyh")]
+z_index = 8
+position = Vector2(56, 56)
+
+[node name="Kings" type="Node2D" parent="White Pieces" unique_id=176807793 groups=["Game Piece", "King"]]
+
+[node name="White King" parent="White Pieces/Kings" unique_id=591060300 instance=ExtResource("2_8v506")]
+z_index = 8
+position = Vector2(8, 56)
+
+[node name="Black Pieces" type="Node2D" parent="." unique_id=897016359]
+
+[node name="Pawns" type="Node2D" parent="Black Pieces" unique_id=1718190666 groups=["Game Piece", "Pawn"]]
+
+[node name="Black Pawn" parent="Black Pieces/Pawns" unique_id=11147747 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(-56, -40)
+
+[node name="Black Pawn2" parent="Black Pieces/Pawns" unique_id=1906962948 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(-40, -40)
+
+[node name="Black Pawn3" parent="Black Pieces/Pawns" unique_id=43522892 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(-24, -40)
+
+[node name="Black Pawn4" parent="Black Pieces/Pawns" unique_id=1478577467 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(-8, -40)
+
+[node name="Black Pawn5" parent="Black Pieces/Pawns" unique_id=545715193 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(8, -40)
+
+[node name="Black Pawn6" parent="Black Pieces/Pawns" unique_id=1253917463 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(24, -40)
+
+[node name="Black Pawn7" parent="Black Pieces/Pawns" unique_id=335833637 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(40, -40)
+
+[node name="Black Pawn8" parent="Black Pieces/Pawns" unique_id=1096955004 instance=ExtResource("13_jcfce")]
+z_index = 2
+position = Vector2(56, -40)
+
+[node name="Knights" type="Node2D" parent="Black Pieces" unique_id=1819605582 groups=["Game Piece", "Knight"]]
+
+[node name="Black Knight" parent="Black Pieces/Knights" unique_id=962037291 instance=ExtResource("11_n2xhk")]
+z_index = 1
+position = Vector2(40, -56)
+
+[node name="Black Knight2" parent="Black Pieces/Knights" unique_id=183925056 instance=ExtResource("11_n2xhk")]
+z_index = 1
+position = Vector2(-40, -56)
+
+[node name="Bishops" type="Node2D" parent="Black Pieces" unique_id=863325223 groups=["Bishop", "Game Piece"]]
+
+[node name="Black Bishop" parent="Black Pieces/Bishops" unique_id=15959432 instance=ExtResource("10_a1b85")]
+z_index = 1
+position = Vector2(24, -56)
+
+[node name="Black Bishop2" parent="Black Pieces/Bishops" unique_id=1340813181 instance=ExtResource("10_a1b85")]
+z_index = 1
+position = Vector2(-24, -56)
+
+[node name="Queens" type="Node2D" parent="Black Pieces" unique_id=982898384 groups=["Game Piece", "Queen"]]
+
+[node name="Black Queen" parent="Black Pieces/Queens" unique_id=194326585 instance=ExtResource("8_u46lk")]
+z_index = 1
+position = Vector2(-8, -56)
+
+[node name="Rooks" type="Node2D" parent="Black Pieces" unique_id=1752129464 groups=["Game Piece", "Rook"]]
+
+[node name="Black Rook" parent="Black Pieces/Rooks" unique_id=296128986 instance=ExtResource("12_5ob2p")]
+z_index = 1
+position = Vector2(-56, -56)
+
+[node name="Black Rook2" parent="Black Pieces/Rooks" unique_id=822764425 instance=ExtResource("12_5ob2p")]
+z_index = 1
+position = Vector2(56, -56)
+
+[node name="Kings" type="Node2D" parent="Black Pieces" unique_id=1548106157 groups=["Game Piece", "King"]]
+
+[node name="Black King" parent="Black Pieces/Kings" unique_id=1116803405 instance=ExtResource("9_161ya")]
+z_index = 1
+position = Vector2(8, -56)
+
+[node name="Dots" type="Node2D" parent="." unique_id=1484006544]

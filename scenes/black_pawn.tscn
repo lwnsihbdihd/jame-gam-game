@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dkdkl7imo5xql"]
+
+[ext_resource type="Texture2D" uid="uid://d1jgfyxgkgjex" path="res://assets/images/chess/pawn_black.png" id="1_33bfb"]
+[ext_resource type="Script" uid="uid://d2fxu3s5skrhj" path="res://scripts/game_piece.gd" id="1_48gjd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_33bfb"]
+size = Vector2(16, 16)
+
+[node name="Black Pawn" type="Node2D" unique_id=1126868638]
+script = ExtResource("1_48gjd")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1264218127]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2103517146]
+shape = SubResource("RectangleShape2D_33bfb")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=669823841]
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("1_33bfb")
+offset = Vector2(0, -8)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_input_event"]
