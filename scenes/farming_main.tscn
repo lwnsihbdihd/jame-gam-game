@@ -15,5 +15,6 @@ one_shot = true
 autostart = true
 
 [node name="FarmGrid" parent="." unique_id=660727257 instance=ExtResource("4_s6qqj")]
+position = Vector2(810, 328)
 
 [connection signal="timeout" from="PassiveGain" to="." method="_on_passive_gain_timeout"]

@@ -10,9 +10,14 @@ var plot_empty = false
 var is_watered = true
 var num_water_missed = 0
 
+var is_locked = true
+var price = 100
+
 func _ready() -> void:
 	plot_empty = true
 	$Plant.hide()
+	$LockedOverlay.show()
+	$LockedOverlay/Price.text = str(price)
 
 func _process(delta: float) -> void:
 	if not plant_growing:
@@ -21,14 +26,17 @@ func _process(delta: float) -> void:
 		#switches ground texture from dry to wet
 	if is_watered:
 		$AnimatedSprite2D.frame = 1
-		print($AnimatedSprite2D.frame)
 	else:
 		$AnimatedSprite2D.frame = 0
-		print($AnimatedSprite2D.frame)
 
+#Detects when clicked
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int):
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+			if is_locked:
+				_purchase()
+				return
+				
 			if Global.farm_action == "None":
 				_plant()
 			elif Global.farm_action == "Sell":
@@ -104,6 +112,17 @@ func _sell():
 
 func _water():
 	is_watered = true
+
+func _purchase():
+	if not is_locked:
+		return
+	
+	if Global.money >= price:
+		Global.money -= price
+		$LockedOverlay.hide()
+		is_locked = false
+	else:
+		print("You do not have enough money")
 
 #These cause the plants to grow when timers finish
 func _on_leek_timer_timeout() -> void:

@@ -4,6 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://c0at34ssir2p5" path="res://icon.svg" id="1_p4lod"]
 [ext_resource type="Script" uid="uid://bx562ahak38wc" path="res://scripts/farm_land.gd" id="1_so3p6"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_1ptfn"]
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_1ptfn"]
 animations = [{
 "frames": [{
@@ -220,6 +224,42 @@ animations = [{
 [node name="FarmLand" type="StaticBody2D" unique_id=1445617048]
 input_pickable = true
 script = ExtResource("1_so3p6")
+
+[node name="LockedOverlay" type="Control" parent="." unique_id=1086512450]
+z_index = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -28.0
+offset_top = -28.0
+offset_right = 28.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="LockedOverlay" unique_id=372014653]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0.43529412)
+
+[node name="Price" type="Label" parent="LockedOverlay" unique_id=2053793043]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "100"
+label_settings = SubResource("LabelSettings_1ptfn")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=159037256]
 scale = Vector2(0.5, 0.5)
