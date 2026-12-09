@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://npsbeoiprxuu"
-path="res://.godot/imported/rook_black.png-bc11c01055a220442159e01ff2a651d4.ctex"
+uid="uid://dnsfao8hg4tsy"
+path="res://.godot/imported/Black_Knight.png-72126b0226ff3d7f3490bc0d3dbd47cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/chess/rook_black.png"
-dest_files=["res://.godot/imported/rook_black.png-bc11c01055a220442159e01ff2a651d4.ctex"]
+source_file="res://assets/images/chess/Black_Knight.png"
+dest_files=["res://.godot/imported/Black_Knight.png-72126b0226ff3d7f3490bc0d3dbd47cd.ctex"]
 
 [params]
 

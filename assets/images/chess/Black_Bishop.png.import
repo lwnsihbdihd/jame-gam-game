@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8owmhsn1eee3"
-path="res://.godot/imported/rook_white.png-1849f7a7e639d7112ad33c7635d03c0a.ctex"
+uid="uid://cf8p2etdy5u4u"
+path="res://.godot/imported/Black_Bishop.png-07f776be4e9742f4756612ba89c25b1d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/chess/rook_white.png"
-dest_files=["res://.godot/imported/rook_white.png-1849f7a7e639d7112ad33c7635d03c0a.ctex"]
+source_file="res://assets/images/chess/Black_Bishop.png"
+dest_files=["res://.godot/imported/Black_Bishop.png-07f776be4e9742f4756612ba89c25b1d.ctex"]
 
 [params]
 

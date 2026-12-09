@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmtbx2vlnshiu"
-path="res://.godot/imported/knight_black.png-a4fd8423392cc8e698fc2640389f86fb.ctex"
+uid="uid://ceg30hm0ks6gh"
+path="res://.godot/imported/Black_Pawn.png-a89224d8c31243c710073f5279dbd679.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/chess/knight_black.png"
-dest_files=["res://.godot/imported/knight_black.png-a4fd8423392cc8e698fc2640389f86fb.ctex"]
+source_file="res://assets/images/chess/Black_Pawn.png"
+dest_files=["res://.godot/imported/Black_Pawn.png-a89224d8c31243c710073f5279dbd679.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cg7fce4353fm1"
-path="res://.godot/imported/bishop_white.png-cb3e1c1edf85a1f1fde99ccca292a569.ctex"
+uid="uid://dke1cu3plrr1a"
+path="res://.godot/imported/White_Knight.png-cc18481dc0e91716df728f474e45fa95.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/chess/bishop_white.png"
-dest_files=["res://.godot/imported/bishop_white.png-cb3e1c1edf85a1f1fde99ccca292a569.ctex"]
+source_file="res://assets/images/chess/White_Knight.png"
+dest_files=["res://.godot/imported/White_Knight.png-cc18481dc0e91716df728f474e45fa95.ctex"]
 
 [params]
 
