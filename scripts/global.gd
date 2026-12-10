@@ -1,9 +1,14 @@
 extends Node
 
+var money = 0
+
+
+
+
+#Constant values for farming game
+#Global storage on farming states
 var plant_selected = 1
 var farm_action = "None"
-
-var money = 0
 
 const LEEK_PRICE = 100
 const LEEK_SELL = 150

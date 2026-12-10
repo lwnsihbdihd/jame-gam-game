@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://drcnjulvdup1e" path="res://scenes/farm_ui.tscn" id="1_r241b"]
 [ext_resource type="Script" uid="uid://3vm2ts3k0kpx" path="res://scripts/farming_main.gd" id="1_wc6rk"]
+[ext_resource type="AudioStream" uid="uid://cjesvbsdfwi4i" path="res://assets/music/Project_7.mp3" id="4_bqr0f"]
 [ext_resource type="PackedScene" uid="uid://d0bdjy87ga5vn" path="res://scenes/farm_grid.tscn" id="4_s6qqj"]
 
 [node name="FarmingMain" type="Node2D" unique_id=224028941]
@@ -16,5 +17,10 @@ autostart = true
 
 [node name="FarmGrid" parent="." unique_id=660727257 instance=ExtResource("4_s6qqj")]
 position = Vector2(810, 328)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1048934054]
+position = Vector2(810, 328)
+stream = ExtResource("4_bqr0f")
+autoplay = true
 
 [connection signal="timeout" from="PassiveGain" to="." method="_on_passive_gain_timeout"]
