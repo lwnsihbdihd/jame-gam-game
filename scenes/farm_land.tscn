@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://gxnhybqur8xh"]
 
 [ext_resource type="Texture2D" uid="uid://bmmakpfmfee5s" path="res://assets/images/farm/Spring Crops.png" id="1_8t6kq"]
-[ext_resource type="Texture2D" uid="uid://c0at34ssir2p5" path="res://icon.svg" id="1_p4lod"]
 [ext_resource type="Script" uid="uid://bx562ahak38wc" path="res://scripts/farm_land.gd" id="1_so3p6"]
+[ext_resource type="Texture2D" uid="uid://dc10soariejk5" path="res://assets/images/farm/dry_dirt-block-pixilart.png" id="2_e278s"]
+[ext_resource type="Texture2D" uid="uid://cwltppl7oef3w" path="res://assets/images/farm/watered-dirt-block-pixilart.png" id="3_n2rv6"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_1ptfn"]
 outline_size = 1
@@ -12,10 +13,10 @@ outline_color = Color(0, 0, 0, 1)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_p4lod")
+"texture": ExtResource("2_e278s")
 }, {
 "duration": 1.0,
-"texture": ExtResource("1_p4lod")
+"texture": ExtResource("3_n2rv6")
 }],
 "loop": 1,
 "name": &"default",
@@ -262,8 +263,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=159037256]
-scale = Vector2(0.5, 0.5)
+scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_1ptfn")
+frame_progress = 0.07586497
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1921083907]
 scale = Vector2(4, 4)
