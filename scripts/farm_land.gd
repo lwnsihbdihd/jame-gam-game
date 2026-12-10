@@ -89,26 +89,29 @@ func _sell():
 	if plot_empty:
 		return
 	
-	var plant_frames = $Plant
+	var money_debuff = (10 - float(num_water_missed))/10
+	if money_debuff < 0:
+		money_debuff = 0
 	
 	if plant_grown == true:
-		if plant == 1:
-			Global.money += Global.LEEK_SELL
-		if plant == 2:
-			Global.money += Global.ONION_SELL
-		if plant == 3:
-			Global.money += Global.STRAWBERRY_SELL
-	elif plant_grown == true and plant.frames >= 3:
-		if plant_frames.frame == 1:
-			Global.money += Global.LEEK_SELL/2
-		if plant_frames.frame == 2:
-			Global.money += Global.ONION_SELL/2
-		if plant_frames.frame == 3:
-			Global.money += Global.STRAWBERRY_SELL/2
+		
+		match plant:
+			1:
+				Global.money += int(Global.LEEK_SELL * money_debuff)
+			2:
+				Global.money += int(Global.ONION_SELL * money_debuff)
+			3: 
+				Global.money += int(Global.STRAWBERRY_SELL * money_debuff)
+			_:
+				print("Invalid plant")
+		$SellParticle.restart()
+		print(num_water_missed)
+		$Plant.hide()
+		plot_empty = true
+		num_water_missed = 0
 	else:
 		print("You harvested to early for anything")
-	$Plant.hide()
-	plot_empty = true
+
 
 func _water():
 	is_watered = true

@@ -265,7 +265,8 @@ vertical_alignment = 1
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=159037256]
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_1ptfn")
-frame_progress = 0.07586497
+frame = 1
+frame_progress = 0.68278223
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1921083907]
 scale = Vector2(4, 4)
@@ -277,6 +278,23 @@ scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_p3vtu")
 animation = &"potato"
 autoplay = "none"
+
+[node name="SellParticle" type="CPUParticles2D" parent="." unique_id=130132698]
+z_index = 2
+emitting = false
+amount = 16
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+emission_shape = 1
+emission_sphere_radius = 5.12
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 75.0
+initial_velocity_max = 80.0
+scale_amount_min = 2.0
+scale_amount_max = 3.0
+color = Color(0.9108696, 2.0455568e-06, 5.7756904e-07, 1)
 
 [node name="LeekTimer" type="Timer" parent="." unique_id=1242678325]
 wait_time = 5.0
