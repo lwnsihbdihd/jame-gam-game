@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://0uykvaffgy6b"]
+
+[ext_resource type="Script" uid="uid://cjvvlffmmov3c" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+
+[node name="Main menu" type="CanvasLayer" unique_id=1829046437]
+script = ExtResource("1_l6cm7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=751114597]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.7107964, 0.5648593, 0.3085113, 1)
+
+[node name="Title" type="Control" parent="." unique_id=607683345]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 320.0
+offset_right = 768.0
+offset_bottom = 128.0
+
+[node name="title" type="RichTextLabel" parent="Title" unique_id=474785173]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -224.0
+offset_right = 224.0
+offset_bottom = 192.0
+grow_horizontal = 2
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/normal_font_size = 88
+bbcode_enabled = true
+text = "[color=black]C[color=white]H[color=black]E[color=white]S[color=black]S[color=white] "
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="2" type="RichTextLabel" parent="Title" unique_id=48871078]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 160.0
+offset_right = 224.0
+offset_bottom = 192.0
+grow_horizontal = 2
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/normal_font_size = 100
+bbcode_enabled = true
+text = "[shake rate=25.0 level=4.0]2[/shake]"
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Title" unique_id=422038453]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 128.0
+offset_right = 448.0
+offset_bottom = 192.0
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+text = "Chess but [wave amp=34 freq=4] [color=darkgreen]better"
+horizontal_alignment = 1
+vertical_alignment = 2
+justification_flags = 160
+
+[node name="PlayButton" type="Button" parent="." unique_id=740704326]
+offset_left = 128.0
+offset_top = 512.0
+offset_right = 320.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 32
+text = "Play"
+
+[node name="CreditButton" type="Button" parent="." unique_id=175764700]
+offset_left = 832.0
+offset_top = 512.0
+offset_right = 1024.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 32
+text = "Credits"
+
+[connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
