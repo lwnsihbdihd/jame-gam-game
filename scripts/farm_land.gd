@@ -130,36 +130,8 @@ func _purchase():
 	else:
 		print("You do not have enough money")
 
+
 #These cause the plants to grow when timers finish
-func _on_leek_timer_timeout() -> void:
-	print("Leek timeout")
-	var leek_plant = $Plant
-	if leek_plant.frame <= 4:
-		if is_watered:
-			leek_plant.frame += 1
-			is_watered = false
-		else:
-			num_water_missed += 1
-		$LeekTimer.start()
-	elif leek_plant.frame == 5:
-		plant_grown = true
-		plant_growing = false
-
-func _on_onion_timer_timeout() -> void:
-	print("Leek timeout")
-	var onion_plant = $Plant
-	if onion_plant.frame <= 4:
-		if is_watered:
-			onion_plant.frame += 1
-			is_watered = false
-		else:
-			num_water_missed += 1
-		$OnionTimer.start()
-	elif onion_plant.frame == 5:
-		plant_grown = true
-		plant_growing = false
-
-func _on_strawberry_timer_timeout() -> void:
 	print("Leek timeout")
 	var strawberry_plant = $Plant
 	if strawberry_plant.frame <= 4:
@@ -170,5 +142,61 @@ func _on_strawberry_timer_timeout() -> void:
 			num_water_missed += 1
 		$StrawberryTimer.start()
 	elif strawberry_plant.frame == 5:
+		plant_grown = true
+		plant_growing = false
+
+
+func _on_carrot_timer_timeout() -> void:
+	print("Carrot timeout")
+	if $Plant.frame <= 4:
+		if is_watered:
+			$Plant.frame += 1
+			is_watered = false
+		else:
+			num_water_missed += 1
+		$CarrotTimer.start()
+	elif $Plant.frame == 5:
+		plant_grown = true
+		plant_growing = false
+
+
+func _on_blueberry_timer_timeout() -> void:
+	print("Blueberry timeout")
+	if $Plant.frame <= 4:
+		if is_watered:
+			$Plant.frame += 1
+			is_watered = false
+		else:
+			num_water_missed += 1
+		$BlueberryTimer.start()
+	elif $Plant.frame == 5:
+		plant_grown = true
+		plant_growing = false
+
+
+func _on_strawberry_timer_timeout() -> void:
+	print("Strawberry timeout")
+	if $Plant.frame <= 4:
+		if is_watered:
+			$Plant.frame += 1
+			is_watered = false
+		else:
+			num_water_missed += 1
+		$StrawberryTimer.start()
+	elif $Plant.frame == 5:
+		plant_grown = true
+		plant_growing = false
+
+
+func _on_pumkin_timer_timeout() -> void:
+	print("Pumpkin timeout")
+	if $Plant.frame <= 4:
+		if is_watered:
+			$Plant.frame += 1
+			is_watered = false
+		else:
+			num_water_missed += 1
+		$PumkinTimer.start()
+	elif $Plant.frame == 5:
 		plant_grown = true
 		plant_growing = false

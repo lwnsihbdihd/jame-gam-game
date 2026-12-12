@@ -298,11 +298,11 @@ scale_amount_min = 2.0
 scale_amount_max = 3.0
 color = Color(0.9108696, 2.0455568e-06, 5.7756904e-07, 1)
 
-[node name="LeekTimer" type="Timer" parent="." unique_id=1242678325]
+[node name="CarrotTimer" type="Timer" parent="." unique_id=1242678325]
 wait_time = 5.0
 one_shot = true
 
-[node name="OnionTimer" type="Timer" parent="." unique_id=1011860701]
+[node name="BlueberryTimer" type="Timer" parent="." unique_id=1011860701]
 wait_time = 5.0
 one_shot = true
 
@@ -310,7 +310,12 @@ one_shot = true
 wait_time = 5.0
 one_shot = true
 
+[node name="PumkinTimer" type="Timer" parent="." unique_id=1370817917]
+wait_time = 5.0
+one_shot = true
+
 [connection signal="input_event" from="." to="." method="_on_input_event"]
-[connection signal="timeout" from="LeekTimer" to="." method="_on_leek_timer_timeout"]
-[connection signal="timeout" from="OnionTimer" to="." method="_on_onion_timer_timeout"]
+[connection signal="timeout" from="CarrotTimer" to="." method="_on_carrot_timer_timeout"]
+[connection signal="timeout" from="BlueberryTimer" to="." method="_on_blueberry_timer_timeout"]
 [connection signal="timeout" from="StrawberryTimer" to="." method="_on_strawberry_timer_timeout"]
+[connection signal="timeout" from="PumkinTimer" to="." method="_on_pumkin_timer_timeout"]
