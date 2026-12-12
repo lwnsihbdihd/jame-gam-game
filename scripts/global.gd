@@ -16,6 +16,16 @@ enum PlantType {
 	PUMPKIN,
 }
 
+enum PIECE_TYPES {
+	PAWN,
+	KING,
+	QUEEN,
+	KNIGHT,
+	BISHOP,
+	ROOK,
+	EMPTY
+}
+
 var plant_selected := PlantType.NONE
 
 
