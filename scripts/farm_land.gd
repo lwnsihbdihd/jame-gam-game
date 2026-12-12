@@ -136,30 +136,16 @@ func _purchase():
 
 
 #These cause the plants to grow when timers finish
-	print("Leek timeout")
-	var strawberry_plant = $Plant
-	if strawberry_plant.frame <= 4:
-		if is_watered:
-			strawberry_plant.frame += 1
-			is_watered = false
-		else:
-			num_water_missed += 1
-		$StrawberryTimer.start()
-	elif strawberry_plant.frame == 5:
-		plant_grown = true
-		plant_growing = false
-
-
 func _on_carrot_timer_timeout() -> void:
 	print("Carrot timeout")
-	if $Plant.frame <= 2:
+	if $Plant.frame <= 1:
 		if is_watered:
 			$Plant.frame += 1
 			is_watered = false
 		else:
 			num_water_missed += 1
 		$CarrotTimer.start()
-	elif $Plant.frame == 1:
+	if $Plant.frame == 2:
 		plant_grown = true
 		plant_growing = false
 
@@ -173,7 +159,7 @@ func _on_blueberry_timer_timeout() -> void:
 		else:
 			num_water_missed += 1
 		$BlueberryTimer.start()
-	elif $Plant.frame == 2:
+	if $Plant.frame == 2:
 		plant_grown = true
 		plant_growing = false
 
@@ -187,7 +173,7 @@ func _on_strawberry_timer_timeout() -> void:
 		else:
 			num_water_missed += 1
 		$StrawberryTimer.start()
-	elif $Plant.frame == 2:
+	if $Plant.frame == 2:
 		plant_grown = true
 		plant_growing = false
 
@@ -201,6 +187,6 @@ func _on_pumkin_timer_timeout() -> void:
 		else:
 			num_water_missed += 1
 		$PumkinTimer.start()
-	elif $Plant.frame == 2:
+	if $Plant.frame == 2:
 		plant_grown = true
 		plant_growing = false
