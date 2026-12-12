@@ -17,6 +17,7 @@ offset_left = 816.0
 offset_top = 576.0
 offset_right = 880.0
 offset_bottom = 640.0
+crop_type = 1
 crop_name = "Carrot"
 crop_icon = ExtResource("2_pq8xa")
 
