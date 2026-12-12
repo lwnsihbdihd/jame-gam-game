@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmmakpfmfee5s"
-path="res://.godot/imported/Spring Crops.png-307c1bc89ae041327a3605f5d271d688.ctex"
+uid="uid://batu2n6y3a1ku"
+path="res://.godot/imported/pumpkin_stage_3.png-51a4d3d5c5c8470825203eba609e9ae5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/farm/Spring Crops.png"
-dest_files=["res://.godot/imported/Spring Crops.png-307c1bc89ae041327a3605f5d271d688.ctex"]
+source_file="res://assets/images/farm/growing animations/pumpkin/pumpkin_stage_3.png"
+dest_files=["res://.godot/imported/pumpkin_stage_3.png-51a4d3d5c5c8470825203eba609e9ae5.ctex"]
 
 [params]
 

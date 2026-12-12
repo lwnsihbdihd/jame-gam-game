@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://duas1u5wbctrq"]
+[gd_scene format=3 uid="uid://dum2vcvmwe4en"]
 
 [ext_resource type="PackedScene" uid="uid://drcnjulvdup1e" path="res://scenes/farm_ui.tscn" id="1_r241b"]
 [ext_resource type="Script" uid="uid://3vm2ts3k0kpx" path="res://scripts/farming_main.gd" id="1_wc6rk"]
@@ -16,10 +16,10 @@ one_shot = true
 autostart = true
 
 [node name="FarmGrid" parent="." unique_id=660727257 instance=ExtResource("4_s6qqj")]
-position = Vector2(810, 328)
+position = Vector2(896, 320)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1048934054]
-position = Vector2(810, 328)
+position = Vector2(896, 320)
 stream = ExtResource("4_bqr0f")
 autoplay = true
 

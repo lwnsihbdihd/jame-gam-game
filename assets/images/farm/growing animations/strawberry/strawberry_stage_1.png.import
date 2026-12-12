@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://j7qkeqd7ohsm"
-path="res://.godot/imported/Tileset Grass Spring.png-f4436f8a3aa50d4b46687f7a0620f933.ctex"
+uid="uid://dceb5dxx0r7f2"
+path="res://.godot/imported/strawberry_stage_1.png-e15d7cc54eee8855d722b2e15258d6f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/farm/Tileset Grass Spring.png"
-dest_files=["res://.godot/imported/Tileset Grass Spring.png-f4436f8a3aa50d4b46687f7a0620f933.ctex"]
+source_file="res://assets/images/farm/growing animations/strawberry/strawberry_stage_1.png"
+dest_files=["res://.godot/imported/strawberry_stage_1.png-e15d7cc54eee8855d722b2e15258d6f2.ctex"]
 
 [params]
 
