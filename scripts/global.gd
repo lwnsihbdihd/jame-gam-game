@@ -4,6 +4,8 @@ var money = 0
 
 signal farm_action_changed(new_action:String)
 
+signal money_changed(new_amount:int)
+
 
 #Global storage on farming states
 enum PlantType {
@@ -36,3 +38,14 @@ func set_farm_action(new_action):
 		
 	farm_action = new_action
 	farm_action_changed.emit(farm_action)
+
+func add_money(amount:int):
+	money += amount
+	money_changed.emit(money)
+
+func remove_money(amount:int):
+	if money < amount:
+		return
+	
+	money -= amount
+	money_changed.emit(money)
