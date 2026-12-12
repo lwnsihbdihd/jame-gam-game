@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://baqrdrtb6qpu5"]
+
+[ext_resource type="Script" uid="uid://kjpurqr1saoa" path="res://scripts/crop_select.gd" id="1_6t2au"]
+
+[node name="CropSelect" type="Button" unique_id=769296183]
+custom_minimum_size = Vector2(64, 64)
+offset_right = 64.0
+offset_bottom = 64.0
+script = ExtResource("1_6t2au")
+crop_name = "Leek"
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
