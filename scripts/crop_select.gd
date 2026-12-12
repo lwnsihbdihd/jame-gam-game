@@ -1,6 +1,6 @@
 extends Button
 
-@export var crop_type: int = 1
+@export var crop_type := Global.PlantType.NONE
 @export var crop_name: String = ""
 @export var crop_icon: Texture2D
 

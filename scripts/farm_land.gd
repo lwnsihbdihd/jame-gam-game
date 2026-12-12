@@ -1,6 +1,6 @@
 extends StaticBody2D
 
-var plant = Global.plant_selected
+var plant := Global.PlantType.NONE
 
 #keeping growing because plant might have extra stage like wilted where its worth less
 var plant_growing = false
@@ -49,41 +49,42 @@ func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int):
 #seperated click actions to make code more readable
 func _plant():
 	if plot_empty:
-		if plant == 1:
-			if Global.money >= Global.LEEK_PRICE:
-				plant_growing = true
-				plot_empty = false
-				$Plant.show()
-				$LeekTimer.start()
-				$Plant.animation = "leek"
-				$Plant.frame = 0
-				Global.money -= Global.LEEK_PRICE
-			else:
-				print("Not enough money")
-		if plant == 2:
-			if Global.money >= Global.ONION_PRICE:
-				plant_growing = true
-				plot_empty = false
-				$Plant.show()
-				$OnionTimer.start()
-				$Plant.animation = "onion"
-				$Plant.frame = 0
-				Global.money -= Global.ONION_PRICE
-			else:
-				print("Not enough money")
-		if plant == 3:
-			if Global.money >= Global.STRAWBERRY_PRICE:
-				plant_growing = true
-				plot_empty = false
-				$Plant.show()
-				$StrawberryTimer.start()
-				$Plant.animation = "strawberry"
-				$Plant.frame = 0
-				Global.money -= Global.STRAWBERRY_PRICE
-			else:
-				print("Not enough money")
+		match plant:
+			Global.PlantType.CARROT:
+				if Global.money >= Global.LEEK_PRICE:
+					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				else:
+					print("Not enough money")
+			Global.PlantType.BLUEBERRY:
+				if Global.money >= Global.LEEK_PRICE:
+					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				else:
+					print("Not enough money")
+			Global.PlantType.STRAWBERRY:
+				if Global.money >= Global.LEEK_PRICE:
+					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				else:
+					print("Not enough money")
+			Global.PlantType.PUMPKIN:
+				if Global.money >= Global.LEEK_PRICE:
+					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				else:
+					print("Not enough money")
+			_:
+				print("Invalid value selected")
 	else:
 		print("Plot is occupied")
+
+
+func _start_growing(anim_name: String, timer: Timer, cost: int) -> void:
+	plant_growing = true
+	plant_grown = false
+	plot_empty = false
+	$Plant.show()
+	timer.start()
+	$Plant.animation = anim_name
+	$Plant.frame = 0
+	Global.money -= cost
 
 func _sell():
 	if plot_empty:
@@ -96,11 +97,13 @@ func _sell():
 	if plant_grown == true:
 		
 		match plant:
-			1:
+			Global.PlantType.CARROT:
 				Global.money += int(Global.LEEK_SELL * money_debuff)
-			2:
+			Global.PlantType.BLUEBERRY:
 				Global.money += int(Global.ONION_SELL * money_debuff)
-			3: 
+			Global.PlantType.STRAWBERRY: 
+				Global.money += int(Global.STRAWBERRY_SELL * money_debuff)
+			Global.PlantType.PUMPKIN: 
 				Global.money += int(Global.STRAWBERRY_SELL * money_debuff)
 			_:
 				print("Invalid plant")

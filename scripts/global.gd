@@ -7,7 +7,19 @@ var money = 0
 
 #Constant values for farming game
 #Global storage on farming states
-var plant_selected = 1
+#var plant_selected = 1
+enum PlantType {
+	NONE,
+	CARROT,
+	BLUEBERRY,
+	STRAWBERRY,
+	PUMPKIN,
+}
+
+var plant_selected := PlantType.NONE
+
+
+
 var farm_action = "None"
 
 const LEEK_PRICE = 100
