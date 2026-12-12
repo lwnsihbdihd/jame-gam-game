@@ -2,8 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://dumku1srfnkxs" path="res://scenes/chess_main.tscn" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://dum2vcvmwe4en" path="res://scenes/farming_main.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://bmvg8ruqookke" path="res://scenes/background.tscn" id="3_sugp2"]
 
 [node name="Main" type="Node2D" unique_id=1889446590]
+
+[node name="Background" parent="." unique_id=1167128394 instance=ExtResource("3_sugp2")]
+z_index = -4096
 
 [node name="Chess Main" parent="." unique_id=1156995668 instance=ExtResource("1_o5qli")]
 position = Vector2(259, 315)
