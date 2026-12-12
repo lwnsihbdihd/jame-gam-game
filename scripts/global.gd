@@ -22,11 +22,14 @@ var plant_selected := PlantType.NONE
 
 var farm_action = "None"
 
-const LEEK_PRICE = 100
-const LEEK_SELL = 150
+const CARROT_PRICE = 100
+const CARROT_SELL = 150
 
-const ONION_PRICE = 100
-const ONION_SELL = 150
+const BLUEBERRY_PRICE = 100
+const BLUEBERRY_SELL = 150
 
 const STRAWBERRY_PRICE = 100
 const STRAWBERRY_SELL = 150
+
+const PUMPKIN_PRICE = 100
+const PUMPKIN_SELL = 150

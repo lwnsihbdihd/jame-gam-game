@@ -15,12 +15,14 @@ func _ready() -> void:
 	$Sprite2D.texture = crop_icon
 	
 	match crop_type:
-		1:
-			price = Global.LEEK_PRICE
-		2:
-			price = Global.ONION_PRICE
-		3:
+		Global.PlantType.CARROT:
+			price = Global.CARROT_PRICE
+		Global.PlantType.BLUEBERRY:
+			price = Global.BLUEBERRY_PRICE
+		Global.PlantType.STRAWBERRY:
 			price = Global.STRAWBERRY_PRICE
+		Global.PlantType.PUMPKIN:
+			price = Global.PUMPKIN_PRICE
 
 func _process(delta: float) -> void:	
 	if price == null:

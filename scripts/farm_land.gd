@@ -51,23 +51,23 @@ func _plant():
 	if plot_empty:
 		match plant:
 			Global.PlantType.CARROT:
-				if Global.money >= Global.LEEK_PRICE:
-					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				if Global.money >= Global.CARROT_PRICE:
+					_start_growing("leek", $LeekTimer, Global.CARROT_PRICE)
 				else:
 					print("Not enough money")
 			Global.PlantType.BLUEBERRY:
-				if Global.money >= Global.LEEK_PRICE:
-					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				if Global.money >= Global.BLUEBERRY_PRICE:
+					_start_growing("leek", $LeekTimer, Global.BLUEBERRY_PRICE)
 				else:
 					print("Not enough money")
 			Global.PlantType.STRAWBERRY:
-				if Global.money >= Global.LEEK_PRICE:
-					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				if Global.money >= Global.STRAWBERRY_PRICE:
+					_start_growing("leek", $LeekTimer, Global.STRAWBERRY_PRICE)
 				else:
 					print("Not enough money")
 			Global.PlantType.PUMPKIN:
-				if Global.money >= Global.LEEK_PRICE:
-					_start_growing("leek", $LeekTimer, Global.LEEK_PRICE)
+				if Global.money >= Global.PUMPKIN_PRICE:
+					_start_growing("leek", $LeekTimer, Global.PUMPKIN_PRICE)
 				else:
 					print("Not enough money")
 			_:
@@ -98,13 +98,13 @@ func _sell():
 		
 		match plant:
 			Global.PlantType.CARROT:
-				Global.money += int(Global.LEEK_SELL * money_debuff)
+				Global.money += int(Global.CARROT_SELL * money_debuff)
 			Global.PlantType.BLUEBERRY:
-				Global.money += int(Global.ONION_SELL * money_debuff)
+				Global.money += int(Global.BLUEBERRY_SELL * money_debuff)
 			Global.PlantType.STRAWBERRY: 
 				Global.money += int(Global.STRAWBERRY_SELL * money_debuff)
 			Global.PlantType.PUMPKIN: 
-				Global.money += int(Global.STRAWBERRY_SELL * money_debuff)
+				Global.money += int(Global.PUMPKIN_SELL * money_debuff)
 			_:
 				print("Invalid plant")
 		$SellParticle.restart()
