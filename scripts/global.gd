@@ -6,6 +6,7 @@ signal farm_action_changed(new_action:String)
 
 signal money_changed(new_amount:int)
 
+signal plant_selected_changed(new_plant: PlantType)
 
 #Global storage on farming states
 enum PlantType {
@@ -49,3 +50,10 @@ func remove_money(amount:int):
 	
 	money -= amount
 	money_changed.emit(money)
+
+func set_plant_selected(new_plant: PlantType):
+	if new_plant == plant_selected:
+		return
+	
+	plant_selected = new_plant
+	plant_selected_changed.emit(plant_selected)
