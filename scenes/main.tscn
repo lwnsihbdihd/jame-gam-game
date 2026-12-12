@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://d2eay145qxrpv"]
+
+[ext_resource type="PackedScene" uid="uid://dumku1srfnkxs" path="res://scenes/chess_main.tscn" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=1889446590]
+
+[node name="Chess Main" parent="." unique_id=1156995668 instance=ExtResource("1_o5qli")]
+position = Vector2(521, 319)
+scale = Vector2(2, 2)
