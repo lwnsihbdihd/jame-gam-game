@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://wicvgbvnhn7a"]
+
+[ext_resource type="Script" uid="uid://cxjo6nsg7gp5e" path="res://scripts/board.gd" id="1_mvo63"]
+[ext_resource type="Texture2D" uid="uid://dvggo0e5dv62o" path="res://assets/images/chess/Chess_Board_3.png" id="2_mfmjd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ujbg4"]
+size = Vector2(128, 128)
+
+[node name="Chess Board" type="Node2D" unique_id=1287348451]
+script = ExtResource("1_mvo63")
+
+[node name="Board" type="Area2D" parent="." unique_id=215661709]
+z_index = -999
+
+[node name="Sprite" type="Sprite2D" parent="Board" unique_id=449014965]
+texture = ExtResource("2_mfmjd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Board" unique_id=572763932]
+shape = SubResource("RectangleShape2D_ujbg4")

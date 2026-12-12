@@ -1,0 +1,301 @@
+[gd_scene format=3 uid="uid://dumku1srfnkxs"]
+
+[ext_resource type="PackedScene" uid="uid://clpwnsvk8bdb3" path="res://scenes/piece.tscn" id="1_rytar"]
+[ext_resource type="PackedScene" uid="uid://wicvgbvnhn7a" path="res://scenes/chess_board.tscn" id="1_sckic"]
+
+[node name="Chess Main" type="Node2D" unique_id=1156995668]
+
+[node name="Chess Board" parent="." unique_id=1287348451 instance=ExtResource("1_sckic")]
+z_index = -4096
+
+[node name="Squares" type="Node2D" parent="." unique_id=877354774]
+
+[node name="Piece49" parent="Squares" unique_id=1197364999 instance=ExtResource("1_rytar")]
+position = Vector2(-24, 24)
+type = 6
+team = 2
+
+[node name="Piece50" parent="Squares" unique_id=1787319483 instance=ExtResource("1_rytar")]
+position = Vector2(-8, 24)
+type = 6
+team = 2
+
+[node name="Piece51" parent="Squares" unique_id=1474763826 instance=ExtResource("1_rytar")]
+position = Vector2(8, 24)
+type = 6
+team = 2
+
+[node name="Piece52" parent="Squares" unique_id=281154103 instance=ExtResource("1_rytar")]
+position = Vector2(24, 24)
+type = 6
+team = 2
+
+[node name="Piece53" parent="Squares" unique_id=1606349 instance=ExtResource("1_rytar")]
+position = Vector2(40, 24)
+type = 6
+team = 2
+
+[node name="Piece54" parent="Squares" unique_id=590029589 instance=ExtResource("1_rytar")]
+position = Vector2(-40, 24)
+type = 6
+team = 2
+
+[node name="Piece55" parent="Squares" unique_id=513522103 instance=ExtResource("1_rytar")]
+position = Vector2(-56, 24)
+type = 6
+team = 2
+
+[node name="Piece56" parent="Squares" unique_id=893230306 instance=ExtResource("1_rytar")]
+position = Vector2(56, 24)
+type = 6
+team = 2
+
+[node name="Piece57" parent="Squares" unique_id=563232383 instance=ExtResource("1_rytar")]
+position = Vector2(-8, 8)
+type = 6
+team = 2
+
+[node name="Piece58" parent="Squares" unique_id=931118774 instance=ExtResource("1_rytar")]
+position = Vector2(24, 8)
+type = 6
+team = 2
+
+[node name="Piece59" parent="Squares" unique_id=578297199 instance=ExtResource("1_rytar")]
+position = Vector2(-24, 8)
+type = 6
+team = 2
+
+[node name="Piece60" parent="Squares" unique_id=1167489189 instance=ExtResource("1_rytar")]
+position = Vector2(40, 8)
+type = 6
+team = 2
+
+[node name="Piece61" parent="Squares" unique_id=783621539 instance=ExtResource("1_rytar")]
+position = Vector2(-40, 8)
+type = 6
+team = 2
+
+[node name="Piece62" parent="Squares" unique_id=486147462 instance=ExtResource("1_rytar")]
+position = Vector2(-56, 8)
+type = 6
+team = 2
+
+[node name="Piece63" parent="Squares" unique_id=590178378 instance=ExtResource("1_rytar")]
+position = Vector2(56, 8)
+type = 6
+team = 2
+
+[node name="Piece64" parent="Squares" unique_id=1948322831 instance=ExtResource("1_rytar")]
+position = Vector2(8, 8)
+type = 6
+team = 2
+
+[node name="Piece33" parent="Squares" unique_id=278840067 instance=ExtResource("1_rytar")]
+position = Vector2(-24, -8)
+type = 6
+team = 2
+
+[node name="Piece34" parent="Squares" unique_id=1537797243 instance=ExtResource("1_rytar")]
+position = Vector2(-8, -8)
+type = 6
+team = 2
+
+[node name="Piece35" parent="Squares" unique_id=2121356881 instance=ExtResource("1_rytar")]
+position = Vector2(8, -8)
+type = 6
+team = 2
+
+[node name="Piece36" parent="Squares" unique_id=1251474697 instance=ExtResource("1_rytar")]
+position = Vector2(24, -8)
+type = 6
+team = 2
+
+[node name="Piece37" parent="Squares" unique_id=866291284 instance=ExtResource("1_rytar")]
+position = Vector2(40, -8)
+type = 6
+team = 2
+
+[node name="Piece38" parent="Squares" unique_id=2133937961 instance=ExtResource("1_rytar")]
+position = Vector2(-40, -8)
+type = 6
+team = 2
+
+[node name="Piece39" parent="Squares" unique_id=1327051649 instance=ExtResource("1_rytar")]
+position = Vector2(-56, -8)
+type = 6
+team = 2
+
+[node name="Piece40" parent="Squares" unique_id=998415781 instance=ExtResource("1_rytar")]
+position = Vector2(56, -8)
+type = 6
+team = 2
+
+[node name="Piece41" parent="Squares" unique_id=658225876 instance=ExtResource("1_rytar")]
+position = Vector2(-8, -24)
+type = 6
+team = 2
+
+[node name="Piece42" parent="Squares" unique_id=1369789107 instance=ExtResource("1_rytar")]
+position = Vector2(24, -24)
+type = 6
+team = 2
+
+[node name="Piece43" parent="Squares" unique_id=397443509 instance=ExtResource("1_rytar")]
+position = Vector2(-24, -24)
+type = 6
+team = 2
+
+[node name="Piece44" parent="Squares" unique_id=563404484 instance=ExtResource("1_rytar")]
+position = Vector2(40, -24)
+type = 6
+team = 2
+
+[node name="Piece45" parent="Squares" unique_id=232484519 instance=ExtResource("1_rytar")]
+position = Vector2(-40, -24)
+type = 6
+team = 2
+
+[node name="Piece46" parent="Squares" unique_id=1520800854 instance=ExtResource("1_rytar")]
+position = Vector2(-56, -24)
+type = 6
+team = 2
+
+[node name="Piece47" parent="Squares" unique_id=1325811365 instance=ExtResource("1_rytar")]
+position = Vector2(56, -24)
+type = 6
+team = 2
+
+[node name="Piece48" parent="Squares" unique_id=1383550302 instance=ExtResource("1_rytar")]
+position = Vector2(8, -24)
+type = 6
+team = 2
+
+[node name="Piece17" parent="Squares" unique_id=1288088854 instance=ExtResource("1_rytar")]
+position = Vector2(-24, -40)
+team = 1
+
+[node name="Piece18" parent="Squares" unique_id=1527335139 instance=ExtResource("1_rytar")]
+position = Vector2(-8, -40)
+team = 1
+
+[node name="Piece19" parent="Squares" unique_id=679091592 instance=ExtResource("1_rytar")]
+position = Vector2(8, -40)
+team = 1
+
+[node name="Piece20" parent="Squares" unique_id=887155177 instance=ExtResource("1_rytar")]
+position = Vector2(24, -40)
+team = 1
+
+[node name="Piece21" parent="Squares" unique_id=2114607378 instance=ExtResource("1_rytar")]
+position = Vector2(40, -40)
+team = 1
+
+[node name="Piece22" parent="Squares" unique_id=326574004 instance=ExtResource("1_rytar")]
+position = Vector2(-40, -40)
+team = 1
+
+[node name="Piece23" parent="Squares" unique_id=1747143934 instance=ExtResource("1_rytar")]
+position = Vector2(-56, -40)
+team = 1
+
+[node name="Piece24" parent="Squares" unique_id=802718597 instance=ExtResource("1_rytar")]
+position = Vector2(56, -40)
+team = 1
+
+[node name="Piece25" parent="Squares" unique_id=1949757998 instance=ExtResource("1_rytar")]
+position = Vector2(-8, -56)
+type = 2
+team = 1
+
+[node name="Piece26" parent="Squares" unique_id=486518573 instance=ExtResource("1_rytar")]
+position = Vector2(24, -56)
+type = 4
+team = 1
+
+[node name="Piece27" parent="Squares" unique_id=1746709094 instance=ExtResource("1_rytar")]
+position = Vector2(-24, -56)
+type = 4
+team = 1
+
+[node name="Piece28" parent="Squares" unique_id=910055328 instance=ExtResource("1_rytar")]
+position = Vector2(40, -56)
+type = 3
+team = 1
+
+[node name="Piece29" parent="Squares" unique_id=533270207 instance=ExtResource("1_rytar")]
+position = Vector2(-40, -56)
+type = 3
+team = 1
+
+[node name="Piece30" parent="Squares" unique_id=896801672 instance=ExtResource("1_rytar")]
+position = Vector2(-56, -56)
+type = 5
+team = 1
+
+[node name="Piece31" parent="Squares" unique_id=456475715 instance=ExtResource("1_rytar")]
+position = Vector2(56, -56)
+type = 5
+team = 1
+
+[node name="Piece32" parent="Squares" unique_id=1124495084 instance=ExtResource("1_rytar")]
+position = Vector2(8, -56)
+type = 1
+team = 1
+
+[node name="Piece16" parent="Squares" unique_id=154620029 instance=ExtResource("1_rytar")]
+position = Vector2(8, 56)
+type = 1
+
+[node name="Piece14" parent="Squares" unique_id=1141669168 instance=ExtResource("1_rytar")]
+position = Vector2(-56, 56)
+type = 5
+
+[node name="Piece15" parent="Squares" unique_id=39321353 instance=ExtResource("1_rytar")]
+position = Vector2(56, 56)
+type = 5
+
+[node name="Piece12" parent="Squares" unique_id=457615003 instance=ExtResource("1_rytar")]
+position = Vector2(40, 56)
+type = 3
+
+[node name="Piece13" parent="Squares" unique_id=1470998816 instance=ExtResource("1_rytar")]
+position = Vector2(-40, 56)
+type = 3
+
+[node name="Piece10" parent="Squares" unique_id=1112258878 instance=ExtResource("1_rytar")]
+position = Vector2(24, 56)
+type = 4
+
+[node name="Piece11" parent="Squares" unique_id=1931588242 instance=ExtResource("1_rytar")]
+position = Vector2(-24, 56)
+type = 4
+
+[node name="Piece9" parent="Squares" unique_id=606828018 instance=ExtResource("1_rytar")]
+position = Vector2(-8, 56)
+type = 2
+
+[node name="Piece" parent="Squares" unique_id=29341519 instance=ExtResource("1_rytar")]
+position = Vector2(-24, 40)
+
+[node name="Piece2" parent="Squares" unique_id=838552679 instance=ExtResource("1_rytar")]
+position = Vector2(-8, 40)
+
+[node name="Piece3" parent="Squares" unique_id=1580001820 instance=ExtResource("1_rytar")]
+position = Vector2(8, 40)
+
+[node name="Piece4" parent="Squares" unique_id=830620973 instance=ExtResource("1_rytar")]
+position = Vector2(24, 40)
+
+[node name="Piece5" parent="Squares" unique_id=308074849 instance=ExtResource("1_rytar")]
+position = Vector2(40, 40)
+
+[node name="Piece6" parent="Squares" unique_id=1906320766 instance=ExtResource("1_rytar")]
+position = Vector2(-40, 40)
+
+[node name="Piece7" parent="Squares" unique_id=560878961 instance=ExtResource("1_rytar")]
+position = Vector2(-56, 40)
+
+[node name="Piece8" parent="Squares" unique_id=1180844678 instance=ExtResource("1_rytar")]
+position = Vector2(56, 40)
+
+[node name="Dots" type="Node2D" parent="." unique_id=447100687]
