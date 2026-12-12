@@ -52,22 +52,22 @@ func _plant():
 		match plant:
 			Global.PlantType.CARROT:
 				if Global.money >= Global.CARROT_PRICE:
-					_start_growing("leek", $LeekTimer, Global.CARROT_PRICE)
+					_start_growing("carrot", $CarrotTimer, Global.CARROT_PRICE)
 				else:
 					print("Not enough money")
 			Global.PlantType.BLUEBERRY:
 				if Global.money >= Global.BLUEBERRY_PRICE:
-					_start_growing("leek", $LeekTimer, Global.BLUEBERRY_PRICE)
+					_start_growing("blueberry", $BlueberryTimer, Global.BLUEBERRY_PRICE)
 				else:
 					print("Not enough money")
 			Global.PlantType.STRAWBERRY:
 				if Global.money >= Global.STRAWBERRY_PRICE:
-					_start_growing("leek", $LeekTimer, Global.STRAWBERRY_PRICE)
+					_start_growing("strawberry", $StrawberryTimer, Global.STRAWBERRY_PRICE)
 				else:
 					print("Not enough money")
 			Global.PlantType.PUMPKIN:
 				if Global.money >= Global.PUMPKIN_PRICE:
-					_start_growing("leek", $LeekTimer, Global.PUMPKIN_PRICE)
+					_start_growing("pumpkin", $PumkinTimer, Global.PUMPKIN_PRICE)
 				else:
 					print("Not enough money")
 			_:
@@ -99,12 +99,16 @@ func _sell():
 		match plant:
 			Global.PlantType.CARROT:
 				Global.money += int(Global.CARROT_SELL * money_debuff)
+				$CarrotTimer.stop()
 			Global.PlantType.BLUEBERRY:
 				Global.money += int(Global.BLUEBERRY_SELL * money_debuff)
+				$BlueberryTimer.stop()
 			Global.PlantType.STRAWBERRY: 
 				Global.money += int(Global.STRAWBERRY_SELL * money_debuff)
+				$StrawberryTimer.stop()
 			Global.PlantType.PUMPKIN: 
 				Global.money += int(Global.PUMPKIN_SELL * money_debuff)
+				$PumkinTimer.stop()
 			_:
 				print("Invalid plant")
 		$SellParticle.restart()
@@ -148,55 +152,55 @@ func _purchase():
 
 func _on_carrot_timer_timeout() -> void:
 	print("Carrot timeout")
-	if $Plant.frame <= 4:
+	if $Plant.frame <= 2:
 		if is_watered:
 			$Plant.frame += 1
 			is_watered = false
 		else:
 			num_water_missed += 1
 		$CarrotTimer.start()
-	elif $Plant.frame == 5:
+	elif $Plant.frame == 1:
 		plant_grown = true
 		plant_growing = false
 
 
 func _on_blueberry_timer_timeout() -> void:
 	print("Blueberry timeout")
-	if $Plant.frame <= 4:
+	if $Plant.frame <= 1:
 		if is_watered:
 			$Plant.frame += 1
 			is_watered = false
 		else:
 			num_water_missed += 1
 		$BlueberryTimer.start()
-	elif $Plant.frame == 5:
+	elif $Plant.frame == 2:
 		plant_grown = true
 		plant_growing = false
 
 
 func _on_strawberry_timer_timeout() -> void:
 	print("Strawberry timeout")
-	if $Plant.frame <= 4:
+	if $Plant.frame <= 1:
 		if is_watered:
 			$Plant.frame += 1
 			is_watered = false
 		else:
 			num_water_missed += 1
 		$StrawberryTimer.start()
-	elif $Plant.frame == 5:
+	elif $Plant.frame == 2:
 		plant_grown = true
 		plant_growing = false
 
 
 func _on_pumkin_timer_timeout() -> void:
 	print("Pumpkin timeout")
-	if $Plant.frame <= 4:
+	if $Plant.frame <= 1:
 		if is_watered:
 			$Plant.frame += 1
 			is_watered = false
 		else:
 			num_water_missed += 1
 		$PumkinTimer.start()
-	elif $Plant.frame == 5:
+	elif $Plant.frame == 2:
 		plant_grown = true
 		plant_growing = false

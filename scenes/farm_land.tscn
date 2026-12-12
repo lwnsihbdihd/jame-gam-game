@@ -1,9 +1,20 @@
 [gd_scene format=3 uid="uid://gxnhybqur8xh"]
 
-[ext_resource type="Texture2D" uid="uid://bmmakpfmfee5s" path="res://assets/images/farm/Spring Crops.png" id="1_8t6kq"]
 [ext_resource type="Script" uid="uid://bx562ahak38wc" path="res://scripts/farm_land.gd" id="1_so3p6"]
 [ext_resource type="Texture2D" uid="uid://dc10soariejk5" path="res://assets/images/farm/dry_dirt-block-pixilart.png" id="2_e278s"]
 [ext_resource type="Texture2D" uid="uid://cwltppl7oef3w" path="res://assets/images/farm/watered-dirt-block-pixilart.png" id="3_n2rv6"]
+[ext_resource type="Texture2D" uid="uid://bfp6kqnyn7del" path="res://assets/images/farm/growing animations/blueberry/blueberry_stage_1.png" id="4_tgyq2"]
+[ext_resource type="Texture2D" uid="uid://c1ft7osl8a18d" path="res://assets/images/farm/growing animations/blueberry/blueberry_stage_2.png" id="5_l7qf6"]
+[ext_resource type="Texture2D" uid="uid://c3l3cnlc5hg13" path="res://assets/images/farm/growing animations/blueberry/blueberry_stage_3.png" id="6_dnedi"]
+[ext_resource type="Texture2D" uid="uid://bn3nqg0hxxypf" path="res://assets/images/farm/growing animations/carrot/carrot_stage_1.png" id="7_j7ivk"]
+[ext_resource type="Texture2D" uid="uid://d3rx83c4kwu07" path="res://assets/images/farm/growing animations/carrot/carrot_stage_2.png" id="8_nrgwk"]
+[ext_resource type="Texture2D" uid="uid://b4jvfskfkktvt" path="res://assets/images/farm/growing animations/carrot/carrot_stage_3.png" id="9_8crev"]
+[ext_resource type="Texture2D" uid="uid://cfr2atf06ipxf" path="res://assets/images/farm/growing animations/pumpkin/pumpkin_stage_1.png" id="10_g5r5b"]
+[ext_resource type="Texture2D" uid="uid://bqo3a0o65fb3v" path="res://assets/images/farm/growing animations/pumpkin/pumpkin_stage_2.png" id="11_6k3b4"]
+[ext_resource type="Texture2D" uid="uid://batu2n6y3a1ku" path="res://assets/images/farm/growing animations/pumpkin/pumpkin_stage_3.png" id="12_c4spj"]
+[ext_resource type="Texture2D" uid="uid://dceb5dxx0r7f2" path="res://assets/images/farm/growing animations/strawberry/strawberry_stage_1.png" id="13_r41qy"]
+[ext_resource type="Texture2D" uid="uid://b34c7noqn6xhc" path="res://assets/images/farm/growing animations/strawberry/strawberry_stage_2.png" id="14_q8c4r"]
+[ext_resource type="Texture2D" uid="uid://b60gj73724ikb" path="res://assets/images/farm/growing animations/strawberry/strawberry_stage_3.png" id="15_ed357"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_1ptfn"]
 outline_size = 1
@@ -26,125 +37,34 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1ptfn"]
 size = Vector2(14, 14)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_p4lod"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(0, 48, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_so3p6"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(16, 48, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_e278s"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(32, 48, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_n2rv6"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(48, 48, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_3ljht"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(64, 48, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_b5q40"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(80, 48, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0v2vs"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(0, 112, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ktamn"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(16, 112, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_yaamt"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(32, 112, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_l65st"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(48, 112, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_68710"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(64, 112, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_50vdo"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(80, 112, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tgyq2"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(32, 80, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_d3vmp"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(16, 80, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_l7qf6"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(48, 80, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_dnedi"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(64, 80, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_j7ivk"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(80, 80, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_nrgwk"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(96, 80, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_8crev"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(0, 16, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_g5r5b"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(16, 16, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_6k3b4"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(32, 16, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_c4spj"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(48, 16, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_r41qy"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(64, 16, 16, 16)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_q8c4r"]
-atlas = ExtResource("1_8t6kq")
-region = Rect2(80, 16, 16, 16)
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_p3vtu"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_p4lod")
+"texture": ExtResource("4_tgyq2")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_so3p6")
+"texture": ExtResource("5_l7qf6")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_e278s")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_n2rv6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_3ljht")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_b5q40")
+"texture": ExtResource("6_dnedi")
 }],
-"loop": 0,
-"name": &"leek",
+"loop": 1,
+"name": &"blueberry",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_j7ivk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nrgwk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8crev")
+}],
+"loop": 1,
+"name": &"carrot",
 "speed": 5.0
 }, {
 "frames": [],
@@ -154,68 +74,27 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_0v2vs")
+"texture": ExtResource("10_g5r5b")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_ktamn")
+"texture": ExtResource("11_6k3b4")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_yaamt")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_l65st")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_68710")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_50vdo")
+"texture": ExtResource("12_c4spj")
 }],
-"loop": 0,
-"name": &"onion",
+"loop": 1,
+"name": &"pumpkin",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_tgyq2")
+"texture": ExtResource("13_r41qy")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_d3vmp")
+"texture": ExtResource("14_q8c4r")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_l7qf6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_dnedi")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_j7ivk")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_nrgwk")
-}],
-"loop": 0,
-"name": &"potato",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_8crev")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_g5r5b")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_6k3b4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_c4spj")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_r41qy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_q8c4r")
+"texture": ExtResource("15_ed357")
 }],
 "loop": 0,
 "name": &"strawberry",
@@ -276,7 +155,7 @@ shape = SubResource("RectangleShape2D_1ptfn")
 position = Vector2(2, -11)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_p3vtu")
-animation = &"potato"
+animation = &"pumpkin"
 autoplay = "none"
 
 [node name="SellParticle" type="CPUParticles2D" parent="." unique_id=130132698]
