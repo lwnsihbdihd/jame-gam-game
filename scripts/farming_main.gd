@@ -12,5 +12,5 @@ func _process(delta: float) -> void:
 
 
 func _on_passive_gain_timeout() -> void:
-	Global.money += 20
+	Global.add_money(20)
 	$PassiveGain.start()
