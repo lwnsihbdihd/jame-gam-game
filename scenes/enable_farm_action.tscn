@@ -3,9 +3,11 @@
 [ext_resource type="Script" uid="uid://pp48w7qyg6ct" path="res://scripts/enable_farm_action.gd" id="1_lwfag"]
 
 [node name="EnableFarmAction" type="Button" unique_id=1343650411]
+custom_minimum_size = Vector2(64, 64)
 offset_right = 8.0
 offset_bottom = 8.0
-text = "Sell"
 script = ExtResource("1_lwfag")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=309949779]
 
 [connection signal="pressed" from="." to="." method="_on_pressed"]

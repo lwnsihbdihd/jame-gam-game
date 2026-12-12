@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://baqrdrtb6qpu5" path="res://scenes/crop_select.tscn" id="1_qxj0q"]
 [ext_resource type="PackedScene" uid="uid://bdyv07b1l0khh" path="res://scenes/enable_farm_action.tscn" id="2_5uxkj"]
 [ext_resource type="PackedScene" uid="uid://d3mfkb0hrfj3j" path="res://scenes/money.tscn" id="3_8j444"]
+[ext_resource type="Texture2D" uid="uid://c0at34ssir2p5" path="res://icon.svg" id="3_58fqx"]
 
 [node name="Farm UI" type="CanvasLayer" unique_id=531857020]
 
@@ -33,17 +34,17 @@ offset_left = 1114.0
 offset_top = 3.0
 offset_right = 1149.0
 offset_bottom = 34.0
-text = ""
 action = "Sell"
 action_name = "Sell"
+action_icon = ExtResource("3_58fqx")
 
 [node name="EnableWatering" parent="." unique_id=1507273002 instance=ExtResource("2_5uxkj")]
 offset_left = 989.0
 offset_top = 2.0
 offset_right = 1024.0
 offset_bottom = 33.0
-text = ""
 action = "Water"
 action_name = "Water"
+action_icon = ExtResource("3_58fqx")
 
 [node name="Money" parent="." unique_id=218671454 instance=ExtResource("3_8j444")]

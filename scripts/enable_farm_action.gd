@@ -2,9 +2,11 @@ extends Button
 
 @export var action: String = ""
 @export var action_name: String = ""
+@export var action_icon: Texture2D
 
 func _ready() -> void:
-	text = action_name
+	#text = action_name
+	$Sprite2D.texture = action_icon
 
 func _process(delta: float) -> void:
 	var style = get_theme_stylebox("normal").duplicate() as StyleBoxFlat
