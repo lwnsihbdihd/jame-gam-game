@@ -11,12 +11,6 @@ func _ready() -> void:
 	#style.bg_color = Color(0, 0, 0, 0)
 	$Panel.add_theme_stylebox_override("panel", style)
 
-func _process(delta: float) -> void:
-	if Global.farm_action == action:
-		style.set_border_width_all(3)
-		style.border_color = Color.RED
-	else:
-		style.set_border_width_all(0)
 
 func _on_pressed() -> void:
 	if Global.farm_action != action:
@@ -26,4 +20,9 @@ func _on_pressed() -> void:
 	
 	print(Global.farm_action)
 
-func _on_farm_action_changed()
+func _on_farm_action_changed(new_action):
+	if new_action == action:
+		style.set_border_width_all(3)
+		style.border_color = Color.RED
+	else:
+		style.set_border_width_all(0)

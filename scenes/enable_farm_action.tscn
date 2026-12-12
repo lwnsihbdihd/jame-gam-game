@@ -10,8 +10,6 @@ offset_bottom = 64.0
 texture_normal = ExtResource("1_5fl05")
 stretch_mode = 4
 script = ExtResource("1_lwfag")
-action = null
-action_name = null
 metadata/_edit_use_anchors_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=309949779]
