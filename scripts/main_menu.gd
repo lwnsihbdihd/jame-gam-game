@@ -2,7 +2,7 @@ extends CanvasLayer
 
 #Currently set tonfarming main
 #Im planning on integrating the mains after we merge, and keeping mine seperate rn to prevent merge conflicts
-var main_scene_path = "res://scenes/farming_main.tscn"
+var main_scene_path = "res://scenes/main.tscn"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
