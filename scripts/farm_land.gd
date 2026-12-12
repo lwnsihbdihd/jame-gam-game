@@ -84,7 +84,7 @@ func _start_growing(anim_name: String, timer: Timer, cost: int) -> void:
 	timer.start()
 	$Plant.animation = anim_name
 	$Plant.frame = 0
-	Global.money -= cost
+	Global.remove_money(cost)
 
 func _sell():
 	if plot_empty:
@@ -98,16 +98,16 @@ func _sell():
 		
 		match plant:
 			Global.PlantType.CARROT:
-				Global.money += int(Global.CARROT_SELL * money_debuff)
+				Global.add_money(int(Global.CARROT_SELL * money_debuff))
 				$CarrotTimer.stop()
 			Global.PlantType.BLUEBERRY:
-				Global.money += int(Global.BLUEBERRY_SELL * money_debuff)
+				Global.add_money(int(Global.BLUEBERRY_SELL * money_debuff))
 				$BlueberryTimer.stop()
 			Global.PlantType.STRAWBERRY: 
-				Global.money += int(Global.STRAWBERRY_SELL * money_debuff)
+				Global.add_money(int(Global.STRAWBERRY_SELL * money_debuff))
 				$StrawberryTimer.stop()
 			Global.PlantType.PUMPKIN: 
-				Global.money += int(Global.PUMPKIN_SELL * money_debuff)
+				Global.add_money(int(Global.PUMPKIN_SELL * money_debuff))
 				$PumkinTimer.stop()
 			_:
 				print("Invalid plant")
@@ -128,7 +128,7 @@ func _purchase():
 		return
 	
 	if Global.money >= price:
-		Global.money -= price
+		Global.remove_money(price)
 		$LockedOverlay.hide()
 		is_locked = false
 	else:
