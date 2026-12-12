@@ -2,6 +2,7 @@ extends Button
 
 @export var crop_type: int = 1
 @export var crop_name: String = ""
+@export var crop_icon: Texture2D
 
 var price
 
@@ -10,8 +11,8 @@ var style = get_theme_stylebox("normal").duplicate() as StyleBoxFlat
 # Called when the node enters the scene tree for the first time.
 
 func _ready() -> void:
-	print(style.bg_color)
-	text = crop_name
+	#text = crop_name
+	$Sprite2D.texture = crop_icon
 	
 	match crop_type:
 		1:
@@ -22,6 +23,9 @@ func _ready() -> void:
 			price = Global.STRAWBERRY_PRICE
 
 func _process(delta: float) -> void:	
+	if price == null:
+		return
+	
 	if crop_type == Global.plant_selected:
 		style.set_border_width_all(3)
 		style.border_color = Color.WHITE
