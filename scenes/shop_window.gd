@@ -3,10 +3,11 @@ extends Button
 @export var piece_type: Global.PIECE_TYPES
 
 var price
+var style = StyleBoxFlat.new()
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	
+	Global.money_changed.connect(_on_money_changed)
+	add_theme_stylebox_override("normal", style)
 	
 	match piece_type:
 		Global.PIECE_TYPES.PAWN:
@@ -33,3 +34,9 @@ func _ready() -> void:
 			price = 0
 	
 	$Label.text = str(price)
+
+func _on_money_changed(new_money):
+	if price > Global.money:
+		style.bg_color = Color.WEB_MAROON
+	else:
+		style.bg_color = Color.from_hsv(0.1, 0.1, 0.1, 0.6)
