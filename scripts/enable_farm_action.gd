@@ -6,8 +6,9 @@ extends TextureButton
 
 var style := StyleBoxFlat.new()
 func _ready() -> void:
+	Global.farm_action_changed.connect(_on_farm_action_changed)
 	$Sprite2D.texture = action_icon
-	style.bg_color = Color(0, 0, 0, 0) # Transparent background so only the border shows
+	#style.bg_color = Color(0, 0, 0, 0)
 	$Panel.add_theme_stylebox_override("panel", style)
 
 func _process(delta: float) -> void:
@@ -17,10 +18,12 @@ func _process(delta: float) -> void:
 	else:
 		style.set_border_width_all(0)
 
-func _on_pressed() -> void:	
+func _on_pressed() -> void:
 	if Global.farm_action != action:
-		Global.farm_action = action
+		Global.set_farm_action(action)
 	else:
-		Global.farm_action = "None"
+		Global.set_farm_action("None")
 	
 	print(Global.farm_action)
+
+func _on_farm_action_changed()

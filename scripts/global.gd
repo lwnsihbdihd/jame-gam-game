@@ -2,12 +2,10 @@ extends Node
 
 var money = 0
 
+signal farm_action_changed(new_action:String)
 
 
-
-#Constant values for farming game
 #Global storage on farming states
-#var plant_selected = 1
 enum PlantType {
 	NONE,
 	CARROT,
@@ -17,8 +15,6 @@ enum PlantType {
 }
 
 var plant_selected := PlantType.NONE
-
-
 
 var farm_action = "None"
 
@@ -33,3 +29,10 @@ const STRAWBERRY_SELL = 150
 
 const PUMPKIN_PRICE = 100
 const PUMPKIN_SELL = 150
+
+func set_farm_action(new_action):
+	if farm_action == new_action:
+		return
+		
+	farm_action = new_action
+	farm_action_changed.emit(farm_action)
