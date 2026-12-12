@@ -6,7 +6,7 @@
 [node name="Main" type="Node2D" unique_id=1889446590]
 
 [node name="Chess Main" parent="." unique_id=1156995668 instance=ExtResource("1_o5qli")]
-position = Vector2(521, 319)
+position = Vector2(259, 315)
 scale = Vector2(2, 2)
 
 [node name="FarmingMain" parent="." unique_id=224028941 instance=ExtResource("2_0wfyh")]

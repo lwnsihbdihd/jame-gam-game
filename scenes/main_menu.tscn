@@ -42,14 +42,15 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = 160.0
-offset_right = 224.0
-offset_bottom = 192.0
+offset_left = 162.0
+offset_top = 10.0
+offset_right = 226.0
+offset_bottom = 202.0
 grow_horizontal = 2
 theme_override_constants/outline_size = 8
-theme_override_font_sizes/normal_font_size = 100
+theme_override_font_sizes/normal_font_size = 124
 bbcode_enabled = true
-text = "[shake rate=25.0 level=4.0]2[/shake]"
+text = "[font=res://assets/fonts/PixelGame-R9AZe.otf][shake rate=25.0 level=4.0]2[/shake]"
 scroll_active = false
 horizontal_alignment = 1
 vertical_alignment = 1

@@ -13,7 +13,7 @@ dest_files=["res://.godot/imported/Project_7.mp3-b357c51ccd7af5c64a2c6323c86ac03
 [params]
 
 loop=true
-loop_offset=0
-bpm=128.0
+loop_offset=0.0
+bpm=130.0
 beat_count=0
 bar_beats=4
