@@ -25,6 +25,23 @@ layout_mode = 2
 
 [node name="ShopWindow2" parent="ScrollContainer/VBoxContainer" unique_id=859652329 instance=ExtResource("1_lx5au")]
 layout_mode = 2
+piece_type = 3
+
+[node name="ShopWindow3" parent="ScrollContainer/VBoxContainer" unique_id=1847279362 instance=ExtResource("1_lx5au")]
+layout_mode = 2
+piece_type = 4
+
+[node name="ShopWindow4" parent="ScrollContainer/VBoxContainer" unique_id=1249106745 instance=ExtResource("1_lx5au")]
+layout_mode = 2
+piece_type = 5
+
+[node name="ShopWindow5" parent="ScrollContainer/VBoxContainer" unique_id=1376314427 instance=ExtResource("1_lx5au")]
+layout_mode = 2
+piece_type = 2
+
+[node name="ShopWindow6" parent="ScrollContainer/VBoxContainer" unique_id=706922018 instance=ExtResource("1_lx5au")]
+layout_mode = 2
+piece_type = 1
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=34755582]
 visible = false
