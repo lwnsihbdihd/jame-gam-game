@@ -1,18 +1,15 @@
-extends Button
+extends TextureButton
 
 @export var crop_type := Global.PlantType.NONE
 @export var crop_name: String = ""
 @export var crop_icon: Texture2D
 
 var price
-
-var style = get_theme_stylebox("normal").duplicate() as StyleBoxFlat
-
-# Called when the node enters the scene tree for the first time.
+var style := StyleBoxFlat.new()
 
 func _ready() -> void:
-	#text = crop_name
 	$Sprite2D.texture = crop_icon
+	$Panel.add_theme_stylebox_override("panel", style)
 	
 	match crop_type:
 		Global.PlantType.CARROT:
@@ -36,12 +33,10 @@ func _process(delta: float) -> void:
 	
 	if price > Global.money:
 		style.bg_color = Color.WEB_MAROON
+		self_modulate = Color(1.0, 0.5, 0.5) 
 	else:
 		style.bg_color = Color.from_hsv(0.1, 0.1, 0.1, 0.6)
-		
-	add_theme_stylebox_override("normal", style)
-	add_theme_stylebox_override("hover", style)
-	add_theme_stylebox_override("pressed", style)
+		self_modulate = Color.WHITE
 
 func _on_pressed() -> void:
 	Global.plant_selected = crop_type

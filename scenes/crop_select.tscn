@@ -1,16 +1,35 @@
 [gd_scene format=3 uid="uid://baqrdrtb6qpu5"]
 
 [ext_resource type="Script" uid="uid://kjpurqr1saoa" path="res://scripts/crop_select.gd" id="1_6t2au"]
+[ext_resource type="Texture2D" uid="uid://da3dmd8bmgwir" path="res://assets/images/farm/button_frame.png" id="1_xadtk"]
 
-[node name="CropSelect" type="Button" unique_id=769296183]
+[node name="CropSelect" type="TextureButton" unique_id=840789946]
 custom_minimum_size = Vector2(64, 64)
 offset_right = 64.0
 offset_bottom = 64.0
+texture_normal = ExtResource("1_xadtk")
+stretch_mode = 4
 script = ExtResource("1_6t2au")
 crop_name = "Leek"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=695132853]
-scale = Vector2(4, 4)
+scale = Vector2(3, 3)
 centered = false
+offset = Vector2(2.5, 2.5)
+
+[node name="Panel" type="Panel" parent="." unique_id=700855572]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+mouse_filter = 2
 
 [connection signal="pressed" from="." to="." method="_on_pressed"]
