@@ -95,8 +95,11 @@ func show_moves(piece: Node) -> void:
 			var new_pos = pos + dir
 			if not board.is_outside_board(new_pos):
 				var front = board.get_piece_at_pos(new_pos)
+				var front_front = board.get_piece_at_pos(Vector2(new_pos.x, new_pos.y + 1))
 				if front and front.type == front.PIECE_TYPES.EMPTY:
 					dot().position = board.get_global_pos(new_pos)
+				if front_front and front_front.type == front_front.PIECE_TYPES.EMPTY and pos.y == 2:
+					dot().position = board.get_global_pos(Vector2(new_pos.x, new_pos.y + 1))
 				for side in [-1, 1]:
 					var diagonal = Vector2(new_pos.x + side, new_pos.y)
 					var target = board.get_piece_at_pos(diagonal)
