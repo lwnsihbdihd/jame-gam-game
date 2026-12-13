@@ -4,6 +4,9 @@ extends Node
 @onready var squares: Node2D = $Squares
 @onready var dots: Node2D = %Dots
 
+@onready var game_over_screen: Control = self.get_parent().get_node("Game Over")
+@onready var game_over_text := game_over_screen.get_node("Label")
+
 @onready var shop: Control = self.get_parent().get_node("Shop")
 @onready var shop_windows: Array = shop.get_node("ScrollContainer/VBoxContainer").get_children()
 var selected_shop_item
@@ -196,11 +199,13 @@ func move_piece(destination: Node2D) -> void:
 			can_castle_queen_side = false
 	if dest.type == Global.PIECE_TYPES.KING:
 		if dest.team == player_team:
-			winner = "ai"
 			game_over = true
+			game_over_screen.visible = true
+			game_over_text.text = "You Lost..."
 		if not dest.team == player_team:
-			winner = "player"
+			game_over_screen.visible = true
 			game_over = true
+			game_over_text.text = "You Won!"
 	dest.type = piece.type
 	dest.team = piece.team
 	piece.type = Global.PIECE_TYPES.EMPTY

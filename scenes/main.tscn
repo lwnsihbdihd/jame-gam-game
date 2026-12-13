@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://u3dwllmpx7y2" path="res://scenes/shop.tscn" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://d3mfkb0hrfj3j" path="res://scenes/money.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://bmvg8ruqookke" path="res://scenes/background.tscn" id="5_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bddhsv6p8kse5" path="res://scenes/game_over.tscn" id="6_tefeu"]
 
 [node name="Main" type="Node2D" unique_id=1889446590]
 
@@ -23,3 +24,7 @@ offset_bottom = 720.0
 
 [node name="Money" parent="." unique_id=218671454 instance=ExtResource("4_jyhfs")]
 offset_bottom = 64.0
+
+[node name="Game Over" parent="." unique_id=438253120 instance=ExtResource("6_tefeu")]
+visible = false
+z_index = 4096
