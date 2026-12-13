@@ -4,7 +4,7 @@
 
 [sub_resource type="LabelSettings" id="LabelSettings_ujbg4"]
 font = ExtResource("1_xeevv")
-font_size = 12
+font_size = 136
 
 [node name="Game Over" type="Control" unique_id=438253120]
 layout_mode = 3
@@ -12,8 +12,10 @@ anchors_preset = 0
 
 [node name="Panel" type="Panel" parent="." unique_id=1967983897]
 layout_mode = 0
-offset_right = 150.0
-offset_bottom = 65.0
+offset_left = 214.0
+offset_top = 166.0
+offset_right = 931.0
+offset_bottom = 433.0
 
 [node name="Label" type="Label" parent="." unique_id=1982650983]
 layout_mode = 1
@@ -22,62 +24,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 9.0
-offset_top = 8.5
-offset_right = 141.0
-offset_bottom = 31.5
+offset_left = 272.0
+offset_top = 225.0
+offset_right = 876.0
+offset_bottom = 382.0
 grow_horizontal = 2
 grow_vertical = 2
-label_settings = SubResource("LabelSettings_ujbg4")
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Main Menu" type="Button" parent="." unique_id=2064497276]
-layout_mode = 0
-offset_left = 9.0
-offset_top = 40.0
-offset_right = 65.0
-offset_bottom = 56.0
-
-[node name="Label" type="Label" parent="Main Menu" unique_id=366810229]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -26.0
-offset_top = -8.0
-offset_right = 27.0
-offset_bottom = 8.0
-grow_horizontal = 2
-grow_vertical = 2
-text = "Main Menu"
-label_settings = SubResource("LabelSettings_ujbg4")
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Back" type="Button" parent="." unique_id=1809686534]
-layout_mode = 0
-offset_left = 83.0
-offset_top = 39.0
-offset_right = 139.0
-offset_bottom = 55.0
-
-[node name="Label" type="Label" parent="Back" unique_id=142482578]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -26.0
-offset_top = -8.0
-offset_right = 28.0
-offset_bottom = 8.0
-grow_horizontal = 2
-grow_vertical = 2
-text = "Play Again"
+text = "You Won"
 label_settings = SubResource("LabelSettings_ujbg4")
 horizontal_alignment = 1
 vertical_alignment = 1

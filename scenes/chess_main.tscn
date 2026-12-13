@@ -435,4 +435,10 @@ unique_name_in_owner = true
 wait_time = 10.0
 one_shot = true
 
+[node name="capture" type="AudioStreamPlayer2D" parent="." unique_id=65314856]
+
+[node name="move" type="AudioStreamPlayer2D" parent="." unique_id=308150454]
+
+[node name="king_capture" type="AudioStreamPlayer2D" parent="." unique_id=166568170]
+
 [connection signal="timeout" from="PlayerTimer" to="." method="_on_player_timer_timeout"]
