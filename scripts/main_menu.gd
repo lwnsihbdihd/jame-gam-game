@@ -11,3 +11,7 @@ func _ready() -> void:
 #Switches from 
 func _on_play_button_pressed() -> void:
 	get_tree().change_scene_to_file(main_scene_path)
+
+
+func _on_credit_button_pressed() -> void:
+	pass # Replace with function body.
