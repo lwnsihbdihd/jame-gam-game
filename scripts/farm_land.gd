@@ -111,6 +111,7 @@ func _sell():
 				$PumkinTimer.stop()
 			_:
 				print("Invalid plant")
+		$SellSFX.play()
 		$SellParticle.restart()
 		print(num_water_missed)
 		$Plant.hide()

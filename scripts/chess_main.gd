@@ -16,13 +16,17 @@ var player_2_type
 
 var is_ai_thinking: bool
 var moved_team
+var current_turn: Global.PIECE_TEAM
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	player_team = Global.player_team
 	player_2_team = Global.player_2_team
 	player_2_type = Global.player_2_type
-
+	
+	current_turn = player_team
+	
+	$PlayerTimer.start()
 	_connect_pieces()
 
 func dot() -> Node2D:
@@ -51,7 +55,7 @@ func promote(selection: Node2D) -> void:
 	promoted_piece = null
 	selected_piece = null
 	is_promoting = false
-	ai_move()
+	_switch_turn()
 	self.get_node("Promote Interface").queue_free()
 
 func delete_dots() -> void:
@@ -68,6 +72,8 @@ func _on_piece_select(piece: Node) -> void:
 	if is_ai_thinking:
 		return
 	if piece.type == Global.PIECE_TYPES.EMPTY:
+		return
+	if piece.team != current_turn:
 		return
 	show_moves(piece)
 
@@ -88,6 +94,8 @@ func ai_move() -> void:
 		move_piece(options.pick_random())
 		break
 	is_ai_thinking = false
+	if current_turn == player_2_team:
+		_switch_turn()
 
 func move_piece(destination: Node2D) -> void:
 	var piece = selected_piece
@@ -144,8 +152,8 @@ func move_piece(destination: Node2D) -> void:
 	
 	delete_dots()
 	selected_piece = null
-	if moved_team == player_team and not is_promoting:
-		ai_move()
+	if not is_promoting:
+		_switch_turn()
 
 func _is_path_clear(pos: Vector2, offset: Array) -> bool:
 	for i in offset:
@@ -158,6 +166,16 @@ func _has_rook(pos: Vector2) -> bool:
 	var piece = board.get_piece_at_pos(pos)
 	return piece.type == Global.PIECE_TYPES.ROOK and piece.team == player_team
 
+func _switch_turn():
+	if current_turn == player_team:
+		current_turn = player_2_team
+		$PlayerTimer.stop()
+		if player_2_type == Global.PLAYER_2_TYPE.AI:
+			ai_move()
+	else:
+		current_turn = player_team
+		$PlayerTimer.start()
+
 # instantiates and places dots based on selected piece
 func show_moves(piece: Node) -> void:
 	delete_dots()
@@ -166,7 +184,9 @@ func show_moves(piece: Node) -> void:
 	if selected_piece == piece:
 		selected_piece = null
 		return
-
+	
+	
+	
 	selected_piece = piece
 	if piece.type == Global.PIECE_TYPES.ROOK or piece.type == Global.PIECE_TYPES.BISHOP or piece.type == Global.PIECE_TYPES.QUEEN:
 		for dir in direction:
@@ -221,3 +241,12 @@ func show_moves(piece: Node) -> void:
 			
 			if can_castle_queen_side and _is_path_clear(pos, [-1, -2, -3]) and _has_rook(Vector2(1, pos.y)):
 				dot().position = board.get_global_pos(Vector2(pos.x - 2, pos.y))
+
+
+func _on_player_timer_timeout() -> void:
+	if current_turn != player_team:
+		return
+	
+	delete_dots()
+	selected_piece = null
+	_switch_turn()
