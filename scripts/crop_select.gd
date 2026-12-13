@@ -1,11 +1,11 @@
 extends TextureButton
 
-@export var crop_type := Global.PlantType.NONE
+@export var crop_type = Global.PlantType.NONE
 @export var crop_name: String = ""
 @export var crop_icon: Texture2D
 
 var price
-var style := StyleBoxFlat.new()
+var style = StyleBoxFlat.new()
 
 func _ready() -> void:
 	$Sprite2D.texture = crop_icon

@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dbog50lb34j0m"]
+
+[ext_resource type="Script" uid="uid://4mc7yuiopxv2" path="res://scripts/promote.gd" id="1_a2chj"]
+[ext_resource type="Texture2D" uid="uid://dy5t1idflylqw" path="res://assets/images/chess/White_Bishop.png" id="1_cd4n5"]
+[ext_resource type="Texture2D" uid="uid://dke1cu3plrr1a" path="res://assets/images/chess/White_Knight.png" id="2_a2chj"]
+[ext_resource type="Texture2D" uid="uid://c0s3380skc5cg" path="res://assets/images/chess/White_Queen.png" id="4_a2chj"]
+[ext_resource type="Texture2D" uid="uid://cfv0ulekgmcqv" path="res://assets/images/chess/White_Rook_1.png" id="4_n814m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ujbg4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cd4n5")
+}],
+"loop": 1,
+"name": &"Bishop",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_a2chj")
+}],
+"loop": 1,
+"name": &"Knight",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_a2chj")
+}],
+"loop": 1,
+"name": &"Queen",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_n814m")
+}],
+"loop": 1,
+"name": &"Rook",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_puxwm"]
+size = Vector2(16, 16)
+
+[node name="Promote" type="Node2D" unique_id=1251133664]
+script = ExtResource("1_a2chj")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=356926928]
+sprite_frames = SubResource("SpriteFrames_ujbg4")
+animation = &"Queen"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=476853181]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=760481513]
+shape = SubResource("RectangleShape2D_puxwm")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_input_event"]

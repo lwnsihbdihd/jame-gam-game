@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://dlgoj4ce8h47"]
+[gd_scene format=3 uid="uid://deoef47nerb3i"]
 
-[ext_resource type="Script" path="res://scenes/shop_window.gd" id="1_dnqqe"]
+[ext_resource type="Script" uid="uid://cox8n02r0cwqx" path="res://scripts/shop_window.gd" id="1_dnqqe"]
 [ext_resource type="Texture2D" uid="uid://cf8p2etdy5u4u" path="res://assets/images/chess/Black_Bishop.png" id="2_63qyf"]
 
 [node name="ShopWindow" type="Button" unique_id=1259841905]

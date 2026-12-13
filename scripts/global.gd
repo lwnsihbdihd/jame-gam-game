@@ -1,5 +1,35 @@
 extends Node
 
+enum PIECE_TYPES {
+	PAWN,
+	KING,
+	QUEEN,
+	KNIGHT,
+	BISHOP,
+	ROOK,
+	EMPTY
+}
+
+# not used for now
+enum PROMOTION_OPTIONS {
+	PAWN,
+	KING,
+	QUEEN,
+	KNIGHT,
+	BISHOP,
+	ROOK
+}
+
+enum PIECE_TEAM { WHITE, BLACK, NEUTRAL }
+
+enum PLAYER_TEAM { WHITE, BLACK }
+var player_team = PLAYER_TEAM.WHITE
+
+enum PLAYER_2_TEAM { WHITE, BLACK }
+var player_2_team = PLAYER_2_TEAM.BLACK
+
+enum PLAYER_2_TYPE { HUMAN, AI }
+var player_2_type = PLAYER_2_TYPE.AI
 var money = 0
 
 signal farm_action_changed(new_action:String)
@@ -32,6 +62,13 @@ const STRAWBERRY_SELL = 150
 
 const PUMPKIN_PRICE = 100
 const PUMPKIN_SELL = 150
+
+const PAWN_PRICE = 200
+const KIGHT_PRICE = 500
+const ROOK_PRICE = 750
+const BISHOP_PRICE = 500
+const QUEEN_PRICE = 2000
+const KING_PRICE = 5000
 
 func set_farm_action(new_action):
 	if farm_action == new_action:

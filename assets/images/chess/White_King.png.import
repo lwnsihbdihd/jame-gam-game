@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bt7qfqrdypsn3"
-path="res://.godot/imported/queen_white.png-7c525a2d4642128310aa932ca2d99365.ctex"
+uid="uid://vuxicyxa7280"
+path="res://.godot/imported/White_King.png-a4ce9c28f02edb4c6be589ada35dbdc3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/chess/queen_white.png"
-dest_files=["res://.godot/imported/queen_white.png-7c525a2d4642128310aa932ca2d99365.ctex"]
+source_file="res://assets/images/chess/White_King.png"
+dest_files=["res://.godot/imported/White_King.png-a4ce9c28f02edb4c6be589ada35dbdc3.ctex"]
 
 [params]
 
