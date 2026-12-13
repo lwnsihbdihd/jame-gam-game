@@ -29,4 +29,3 @@ func set_sprite() -> void:
 func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if event is InputEventMouseButton and event.pressed:
 		promote_selected.emit(self)
-		print("promote option clicked")
