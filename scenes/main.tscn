@@ -22,6 +22,4 @@ offset_top = 64.0
 offset_bottom = 720.0
 
 [node name="Money" parent="." unique_id=218671454 instance=ExtResource("4_jyhfs")]
-offset_left = 64.0
-offset_right = 192.0
 offset_bottom = 64.0

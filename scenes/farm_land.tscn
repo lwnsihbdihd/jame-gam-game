@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://dceb5dxx0r7f2" path="res://assets/images/farm/growing animations/strawberry/strawberry_stage_1.png" id="13_r41qy"]
 [ext_resource type="Texture2D" uid="uid://b34c7noqn6xhc" path="res://assets/images/farm/growing animations/strawberry/strawberry_stage_2.png" id="14_q8c4r"]
 [ext_resource type="Texture2D" uid="uid://b60gj73724ikb" path="res://assets/images/farm/growing animations/strawberry/strawberry_stage_3.png" id="15_ed357"]
+[ext_resource type="AudioStream" uid="uid://dmh86ok3cd4il" path="res://assets/sfx/sell.mp3" id="16_l7qf6"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_1ptfn"]
 outline_size = 1
@@ -178,20 +179,23 @@ scale_amount_max = 3.0
 color = Color(0.9108696, 2.0455568e-06, 5.7756904e-07, 1)
 
 [node name="CarrotTimer" type="Timer" parent="." unique_id=1242678325]
-wait_time = 4.0
+wait_time = 2.0
 one_shot = true
 
 [node name="BlueberryTimer" type="Timer" parent="." unique_id=1011860701]
-wait_time = 6.0
+wait_time = 4.0
 one_shot = true
 
 [node name="StrawberryTimer" type="Timer" parent="." unique_id=722614046]
-wait_time = 5.0
+wait_time = 6.0
 one_shot = true
 
 [node name="PumkinTimer" type="Timer" parent="." unique_id=1370817917]
 wait_time = 10.0
 one_shot = true
+
+[node name="SellSFX" type="AudioStreamPlayer2D" parent="." unique_id=125242646]
+stream = ExtResource("16_l7qf6")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
 [connection signal="timeout" from="CarrotTimer" to="." method="_on_carrot_timer_timeout"]
