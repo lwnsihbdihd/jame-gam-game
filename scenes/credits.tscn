@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://2e4xrcdg2omc"]
 
 [ext_resource type="Texture2D" uid="uid://dvtvakll4wm0a" path="res://assets/images/main menu/Background_Texture.png" id="1_0bpdh"]
+[ext_resource type="Script" uid="uid://rx2jeprqn63" path="res://scripts/credits.gd" id="1_0ctdu"]
+[ext_resource type="Texture2D" uid="uid://5vpy1df3ffrk" path="res://assets/images/main menu/Return_Button.png" id="3_2fbfq"]
 
 [node name="Credits" type="CanvasLayer" unique_id=630542762]
+script = ExtResource("1_0ctdu")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=2088061603]
 anchors_preset = 15
@@ -13,18 +16,29 @@ grow_vertical = 2
 texture = ExtResource("1_0bpdh")
 stretch_mode = 1
 
-[node name="RichTextLabel" type="RichTextLabel" parent="TextureRect" unique_id=241529694]
-layout_mode = 0
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=241529694]
 offset_right = 1136.0
 offset_bottom = 496.0
 theme_override_font_sizes/normal_font_size = 46
 bbcode_enabled = true
-text = "[color=black][font_size=46]Programming-[/font_size][/color]
+text = "[color=black][font_size=46][b]Programming[/b][/font_size][/color]
 [font_size=30]Miles Gilbert (retopro29)
 Harvey Jiang[/font_size]
-[color=STEEL_BLUE  ][font_size=46]Art-[/font_size][/color]
+[color=STEEL_BLUE  ][font_size=46][b]Art[/b][/font_size][/color]
 [font_size=30]Kyle Lu
 Jerry Lin[/font_size]
-[font_size=46][wave amp=34 freq=4][color=crimson]M[/color][color=mediumspringgreen]u[/color][color=TURQUOISE ]s[/color][color=violet]i[/color][color=maroon]c[/color][/wave]-[/font_size]
+[font_size=46][wave amp=34 freq=4][b][color=crimson]M[/color][color=mediumspringgreen]u[/color][color=TURQUOISE ]s[/color][color=violet]i[/color][color=maroon]c[/color][/b][/wave][/font_size]
 [font_size=30]Miles Gilbert (retropro29)[/font_size]
 [font_size=10]sorry for the cooked music[/font_size]"
+horizontal_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1251914408]
+offset_left = 432.0
+offset_top = 512.0
+offset_right = 816.0
+offset_bottom = 640.0
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("3_2fbfq")
+stretch_mode = 4
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]
