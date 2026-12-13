@@ -430,3 +430,9 @@ row = 1
 
 [node name="Dots" type="Node2D" parent="." unique_id=60774342]
 unique_name_in_owner = true
+
+[node name="PlayerTimer" type="Timer" parent="." unique_id=170711816]
+wait_time = 5.0
+one_shot = true
+
+[connection signal="timeout" from="PlayerTimer" to="." method="_on_player_timer_timeout"]
