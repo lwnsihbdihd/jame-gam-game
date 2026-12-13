@@ -9,14 +9,11 @@ signal piece_selected
 var board_pos: Vector2
 
 @export var type: Global.PIECE_TYPES
-@export var team: PIECE_TEAM
+@export var team: Global.PIECE_TEAM
 @export var column: int
 @export var row: int
 
 var directions: Array
-
-
-enum PIECE_TEAM { WHITE, BLACK, NEUTRAL }
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -33,30 +30,36 @@ func set_sprite() -> void:
 		Global.PIECE_TYPES.KING:
 			sprite.animation = "King"
 			directions = [Vector2(0, 1), Vector2(1, 1), Vector2(1, 0), Vector2(1, -1), Vector2(0, -1), Vector2(-1, -1), Vector2(-1, 0), Vector2(-1, 1)]
+			sprite.scale = Vector2(0.66666, 0.66666)
 		Global.PIECE_TYPES.QUEEN:
 			sprite.animation = "Queen"
 			directions = [Vector2(0, 1), Vector2(1, 1), Vector2(1, 0), Vector2(1, -1), Vector2(0, -1), Vector2(-1, -1), Vector2(-1, 0), Vector2(-1, 1)]
+			sprite.scale = Vector2(1, 1)
 		Global.PIECE_TYPES.KNIGHT:
 			sprite.animation = "Knight"
 			directions = [Vector2(1, 2), Vector2(-1, 2), Vector2(2, 1), Vector2(-2, 1), Vector2(1, -2), Vector2(2, -1), Vector2(-1, -2), Vector2(-2, -1)]
+			sprite.scale = Vector2(1, 1)
 		Global.PIECE_TYPES.BISHOP:
 			sprite.animation = "Bishop"
 			directions = [Vector2(1, 1), Vector2(1, -1), Vector2(-1, -1), Vector2(-1, 1)]
+			sprite.scale = Vector2(1, 1)
 		Global.PIECE_TYPES.ROOK:
 			sprite.animation = "Rook"
 			directions = [Vector2(0, 1), Vector2(1, 0), Vector2(0, -1), Vector2(-1, 0)]
+			sprite.scale = Vector2(1, 1)
 		Global.PIECE_TYPES.EMPTY:
 			sprite.animation = "Empty"
 			directions = []
+			sprite.scale = Vector2(1, 1)
 
 func set_team() -> void:
 		match team:
 			# sets piece color to white or black depending on enum
-			PIECE_TEAM.WHITE:
+			Global.PIECE_TEAM.WHITE:
 				sprite.frame = 0
-			PIECE_TEAM.BLACK:
+			Global.PIECE_TEAM.BLACK:
 				sprite.frame = 1
-			PIECE_TEAM.NEUTRAL:
+			Global.PIECE_TEAM.NEUTRAL:
 				sprite.frame = 0
 
 func _on_piece_clicked(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:

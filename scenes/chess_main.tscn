@@ -8,7 +8,7 @@
 script = ExtResource("1_yy7fv")
 
 [node name="Chess Board" parent="." unique_id=1287348451 instance=ExtResource("1_sckic")]
-z_index = -4096
+z_index = -4095
 
 [node name="Squares" type="Node2D" parent="." unique_id=877354774]
 
