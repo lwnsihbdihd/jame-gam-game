@@ -76,22 +76,23 @@ func move_piece(destination: Node2D) -> void:
 		promoted_piece = dest
 		_show_promote(promoted_piece)
 	
-	var distance = dest.board_pos.x - piece.board_pos.x
-	if abs(distance) == 2:
-		var row = piece.board_pos.y
-		var rook_from = board.get_piece_at_pos(Vector2(8 if distance > 0 else 1, row))
-		var rook_to = board.get_piece_at_pos(Vector2(piece.board_pos.x + sign(distance), row))
-		rook_to.type = rook_from.type
-		rook_to.team = rook_from.team
-		rook_from.type = Global.PIECE_TYPES.EMPTY
-		rook_from.team = Global.PIECE_TEAM.NEUTRAL
-		rook_to.set_sprite(); rook_to.set_team()
-		rook_from.set_sprite(); rook_from.set_team()
-		rook_to.piece_selected.connect.call_deferred(_on_piece_select)
-		rook_from.piece_selected.disconnect(_on_piece_select)
+	
 	if piece.type == Global.PIECE_TYPES.KING:
 		can_castle_king_side = false
 		can_castle_queen_side = false
+		var distance = dest.board_pos.x - piece.board_pos.x
+		if abs(distance) == 2:
+			var row = piece.board_pos.y
+			var rook_from = board.get_piece_at_pos(Vector2(8 if distance > 0 else 1, row))
+			var rook_to = board.get_piece_at_pos(Vector2(piece.board_pos.x + sign(distance), row))
+			rook_to.type = rook_from.type
+			rook_to.team = rook_from.team
+			rook_from.type = Global.PIECE_TYPES.EMPTY
+			rook_from.team = Global.PIECE_TEAM.NEUTRAL
+			rook_to.set_sprite(); rook_to.set_team()
+			rook_from.set_sprite(); rook_from.set_team()
+			rook_to.piece_selected.connect.call_deferred(_on_piece_select)
+			rook_from.piece_selected.disconnect(_on_piece_select)
 	if piece.type == Global.PIECE_TYPES.ROOK:
 		if board.get_board_pos(piece.position) == Vector2(8, board.get_board_pos(piece.position).y):
 			can_castle_king_side = false
