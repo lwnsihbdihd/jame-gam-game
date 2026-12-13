@@ -89,7 +89,14 @@ func move_piece(destination: Node2D) -> void:
 		rook_from.set_sprite(); rook_from.set_team()
 		rook_to.piece_selected.connect.call_deferred(_on_piece_select)
 		rook_from.piece_selected.disconnect(_on_piece_select)
-	
+	if piece.type == Global.PIECE_TYPES.KING:
+		can_castle_king_side = false
+		can_castle_queen_side = false
+	if piece.type == Global.PIECE_TYPES.ROOK:
+		if board.get_board_pos(piece.position) == Vector2(8, board.get_board_pos(piece.position).y):
+			can_castle_king_side = false
+		elif board.get_board_pos(piece.position) == Vector2(1, board.get_board_pos(piece.position).y):
+			can_castle_queen_side = false
 	dest.type = piece.type
 	dest.team = piece.team
 	piece.type = Global.PIECE_TYPES.EMPTY
