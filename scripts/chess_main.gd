@@ -100,8 +100,8 @@ func promote(selection: Node2D) -> void:
 	is_promoting = false
 
 	if not game_over:
-	  _switch_turn()
-	  self.get_node("Promote Interface").queue_free()
+		_switch_turn()
+		self.get_node("Promote Interface").queue_free()
 
 
 func delete_dots() -> void:
@@ -121,7 +121,7 @@ func _on_piece_select(piece: Node) -> void:
 		return
 	if piece.team != current_turn:
 		return
-  selected_shop_item = null
+	selected_shop_item = null
 	is_placing_piece = false
 	show_moves(piece)
 
