@@ -63,6 +63,13 @@ const STRAWBERRY_SELL = 150
 const PUMPKIN_PRICE = 100
 const PUMPKIN_SELL = 150
 
+const PAWN_PRICE = 200
+const KIGHT_PRICE = 500
+const ROOK_PRICE = 750
+const BISHOP_PRICE = 500
+const QUEEN_PRICE = 2000
+const KING_PRICE = 5000
+
 func set_farm_action(new_action):
 	if farm_action == new_action:
 		return
