@@ -23,11 +23,12 @@ func _ready() -> void:
 			$Sprite2D.texture = load("res://assets/images/chess/White_Rook_1.png")
 			price = Global.ROOK_PRICE
 		Global.PIECE_TYPES.QUEEN:
-			$Sprite2D.texture = load("res://assets/images/chess/queen_white.png")
+			$Sprite2D.texture = load("res://assets/images/chess/White_Queen.png")
 			price = Global.QUEEN_PRICE
 		Global.PIECE_TYPES.KING:
-			$Sprite2D.texture = load("res://assets/images/chess/king_white.png")
+			$Sprite2D.texture = load("res://assets/images/chess/White_King.png")
 			price = Global.KING_PRICE
+			$Sprite2D.scale = Vector2.ONE*3
 		_:
 			print("Invalid piece type")
 			$Sprite2D.texture = load("res://icon.svg")

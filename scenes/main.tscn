@@ -8,7 +8,7 @@
 
 [node name="Main" type="Node2D" unique_id=1889446590]
 
-[node name="Background" parent="." unique_id=1167128394 instance=ExtResource("3_sugp2")]
+[node name="Background" parent="." unique_id=1167128394 instance=ExtResource("5_sugp2")]
 z_index = -4096
 
 [node name="Chess Main" parent="." unique_id=1156995668 instance=ExtResource("1_o5qli")]
@@ -22,5 +22,6 @@ offset_top = 64.0
 offset_bottom = 720.0
 
 [node name="Money" parent="." unique_id=218671454 instance=ExtResource("4_jyhfs")]
-offset_right = 128.0
+offset_left = 64.0
+offset_right = 192.0
 offset_bottom = 64.0
