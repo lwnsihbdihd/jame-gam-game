@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://p3ub0twwlevn"]
+
+[ext_resource type="PackedScene" uid="uid://dbog50lb34j0m" path="res://scenes/promote.tscn" id="1_lmqf6"]
+
+[node name="Promotion Selection" type="Node2D" unique_id=1787332457]
+
+[node name="Panel" type="Panel" parent="." unique_id=1421312697]
+modulate = Color(0.26728517, 0.26728517, 0.26728517, 1)
+z_index = -30
+offset_left = -35.0
+offset_top = -11.0
+offset_right = 35.0
+offset_bottom = 11.0
+mouse_filter = 2
+
+[node name="Promote" parent="." unique_id=1251133664 instance=ExtResource("1_lmqf6")]
+z_index = 4096
+position = Vector2(-24, 0)
+type = 3
+
+[node name="Promote2" parent="." unique_id=245640778 instance=ExtResource("1_lmqf6")]
+z_index = 4096
+position = Vector2(-8, 0)
+type = 4
+
+[node name="Promote3" parent="." unique_id=102311881 instance=ExtResource("1_lmqf6")]
+z_index = 4096
+position = Vector2(8, 0)
+type = 5
+
+[node name="Promote4" parent="." unique_id=1690699688 instance=ExtResource("1_lmqf6")]
+z_index = 4096
+position = Vector2(24, 0)
+type = 2

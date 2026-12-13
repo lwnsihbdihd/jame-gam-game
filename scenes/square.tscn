@@ -3,15 +3,15 @@
 [ext_resource type="Script" uid="uid://bx61ryllnlx8v" path="res://scripts/square.gd" id="1_i5yup"]
 [ext_resource type="Texture2D" uid="uid://dy5t1idflylqw" path="res://assets/images/chess/White_Bishop.png" id="2_qap4p"]
 [ext_resource type="Texture2D" uid="uid://cf8p2etdy5u4u" path="res://assets/images/chess/Black_Bishop.png" id="3_v45sj"]
+[ext_resource type="Texture2D" uid="uid://vuxicyxa7280" path="res://assets/images/chess/White_King.png" id="5_opkm0"]
 [ext_resource type="Texture2D" uid="uid://casd7su7yb6d7" path="res://assets/images/chess/Empty.png" id="5_u5g8g"]
-[ext_resource type="Texture2D" uid="uid://bjrdh14rfk800" path="res://assets/images/chess/king_white.png" id="6_id71g"]
-[ext_resource type="Texture2D" uid="uid://cb1duf06i72u4" path="res://assets/images/chess/king_black.png" id="7_gturu"]
+[ext_resource type="Texture2D" uid="uid://dyu25e87wjesu" path="res://assets/images/chess/Black_King.png" id="6_i5yup"]
 [ext_resource type="Texture2D" uid="uid://dke1cu3plrr1a" path="res://assets/images/chess/White_Knight.png" id="8_hulus"]
 [ext_resource type="Texture2D" uid="uid://dnsfao8hg4tsy" path="res://assets/images/chess/Black_Knight.png" id="9_q53bt"]
 [ext_resource type="Texture2D" uid="uid://b00oq7j1ocvn7" path="res://assets/images/chess/White_Pawn.png" id="10_2d4uq"]
 [ext_resource type="Texture2D" uid="uid://ceg30hm0ks6gh" path="res://assets/images/chess/Black_Pawn.png" id="11_03ncx"]
-[ext_resource type="Texture2D" uid="uid://bt7qfqrdypsn3" path="res://assets/images/chess/queen_white.png" id="12_vo7j3"]
-[ext_resource type="Texture2D" uid="uid://dnikdkosos6pa" path="res://assets/images/chess/queen_black.png" id="13_uebf4"]
+[ext_resource type="Texture2D" uid="uid://c0s3380skc5cg" path="res://assets/images/chess/White_Queen.png" id="11_opkm0"]
+[ext_resource type="Texture2D" uid="uid://bc43623plq4nf" path="res://assets/images/chess/Black_Queen.png" id="12_i5yup"]
 [ext_resource type="Texture2D" uid="uid://cfv0ulekgmcqv" path="res://assets/images/chess/White_Rook_1.png" id="14_x036w"]
 [ext_resource type="Texture2D" uid="uid://dij4hgxaia8a8" path="res://assets/images/chess/Black_Rook.png" id="15_ob43r"]
 
@@ -38,10 +38,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("6_id71g")
+"texture": ExtResource("5_opkm0")
 }, {
 "duration": 1.0,
-"texture": ExtResource("7_gturu")
+"texture": ExtResource("6_i5yup")
 }],
 "loop": 1,
 "name": &"King",
@@ -71,10 +71,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("12_vo7j3")
+"texture": ExtResource("11_opkm0")
 }, {
 "duration": 1.0,
-"texture": ExtResource("13_uebf4")
+"texture": ExtResource("12_i5yup")
 }],
 "loop": 1,
 "name": &"Queen",
@@ -100,7 +100,7 @@ script = ExtResource("1_i5yup")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=118937133]
 sprite_frames = SubResource("SpriteFrames_ujbg4")
-animation = &"Bishop"
+animation = &"King"
 
 [node name="Area" type="Area2D" parent="." unique_id=1111313002]
 
