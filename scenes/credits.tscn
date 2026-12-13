@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://2e4xrcdg2omc"]
+
+[ext_resource type="Texture2D" uid="uid://dvtvakll4wm0a" path="res://assets/images/main menu/Background_Texture.png" id="1_0bpdh"]
+
+[node name="Credits" type="CanvasLayer" unique_id=630542762]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2088061603]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_0bpdh")
+stretch_mode = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="TextureRect" unique_id=241529694]
+layout_mode = 0
+offset_right = 1136.0
+offset_bottom = 496.0
+theme_override_font_sizes/normal_font_size = 46
+bbcode_enabled = true
+text = "[color=black][font_size=46]Programming-[/font_size][/color]
+[font_size=30]Miles Gilbert (retopro29)
+Harvey Jiang[/font_size]
+[color=STEEL_BLUE  ][font_size=46]Art-[/font_size][/color]
+[font_size=30]Kyle Lu
+Jerry Lin[/font_size]
+[font_size=46][wave amp=34 freq=4][color=crimson]M[/color][color=mediumspringgreen]u[/color][color=TURQUOISE ]s[/color][color=violet]i[/color][color=maroon]c[/color][/wave]-[/font_size]
+[font_size=30]Miles Gilbert (retropro29)[/font_size]
+[font_size=10]sorry for the cooked music[/font_size]"
