@@ -27,7 +27,6 @@ func set_sprite() -> void:
 		Global.PIECE_TYPES.PAWN:
 			sprite.animation = "Pawn"
 			directions = [Vector2(0, 1)]
-			sprite.scale = Vector2(1, 1)
 		Global.PIECE_TYPES.KING:
 			sprite.animation = "King"
 			directions = [Vector2(0, 1), Vector2(1, 1), Vector2(1, 0), Vector2(1, -1), Vector2(0, -1), Vector2(-1, -1), Vector2(-1, 0), Vector2(-1, 1)]

@@ -1,15 +1,10 @@
 extends Node2D
 
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	Global.money = 300
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
+	#I was hoping this would trigger effects from the signal, but it doesnt -_-
+	Global.money = 0
+	Global.add_money(300)
 
 func _on_passive_gain_timeout() -> void:
 	Global.add_money(20)

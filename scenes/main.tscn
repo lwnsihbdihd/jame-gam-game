@@ -2,11 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://dumku1srfnkxs" path="res://scenes/chess_main.tscn" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://dum2vcvmwe4en" path="res://scenes/farming_main.tscn" id="2_0wfyh"]
-[ext_resource type="PackedScene" uid="uid://bmvg8ruqookke" path="res://scenes/background.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bmxy8st0lhyrs" path="res://scenes/shop.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://d3mfkb0hrfj3j" path="res://scenes/money.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://bmvg8ruqookke" path="res://scenes/background.tscn" id="5_sugp2"]
 
 [node name="Main" type="Node2D" unique_id=1889446590]
 
-[node name="Background" parent="." unique_id=1167128394 instance=ExtResource("3_sugp2")]
+[node name="Background" parent="." unique_id=1167128394 instance=ExtResource("5_sugp2")]
 z_index = -4096
 
 [node name="Chess Main" parent="." unique_id=1156995668 instance=ExtResource("1_o5qli")]
@@ -14,3 +16,12 @@ position = Vector2(259, 315)
 scale = Vector2(2, 2)
 
 [node name="FarmingMain" parent="." unique_id=224028941 instance=ExtResource("2_0wfyh")]
+
+[node name="Shop" parent="." unique_id=1559565354 instance=ExtResource("3_sugp2")]
+offset_top = 64.0
+offset_bottom = 720.0
+
+[node name="Money" parent="." unique_id=218671454 instance=ExtResource("4_jyhfs")]
+offset_left = 64.0
+offset_right = 192.0
+offset_bottom = 64.0

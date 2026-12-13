@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://bdyv07b1l0khh" path="res://scenes/enable_farm_action.tscn" id="2_5uxkj"]
 [ext_resource type="Texture2D" uid="uid://h1w3vsgfg1g1" path="res://assets/images/farm/carrot.png" id="2_pq8xa"]
 [ext_resource type="Texture2D" uid="uid://cxo1sy42e8dpx" path="res://assets/images/farm/blueberry.png" id="3_8hnkm"]
-[ext_resource type="PackedScene" uid="uid://d3mfkb0hrfj3j" path="res://scenes/money.tscn" id="3_8j444"]
 [ext_resource type="Texture2D" uid="uid://bojjkqeqi3nel" path="res://assets/images/farm/scythe.png" id="3_gxn6k"]
 [ext_resource type="Texture2D" uid="uid://dun6gs5y4xoxu" path="res://assets/images/farm/watering_can.png" id="4_b6gy8"]
 [ext_resource type="Texture2D" uid="uid://ooyv3nt8mf3k" path="res://assets/images/farm/strawberry.png" id="4_esg8d"]
@@ -49,19 +48,17 @@ crop_name = "Pumpkin"
 crop_icon = ExtResource("5_mx2p8")
 
 [node name="EnableSell" parent="." unique_id=1343650411 instance=ExtResource("2_5uxkj")]
+custom_minimum_size = Vector2(0, 0)
 offset_left = 1088.0
 offset_right = 1152.0
-offset_bottom = 64.0
 action = "Sell"
 action_name = "Sell"
 action_icon = ExtResource("3_gxn6k")
 
 [node name="EnableWatering" parent="." unique_id=1507273002 instance=ExtResource("2_5uxkj")]
+custom_minimum_size = Vector2(0, 0)
 offset_left = 1008.0
 offset_right = 1072.0
-offset_bottom = 64.0
 action = "Water"
 action_name = "Water"
 action_icon = ExtResource("4_b6gy8")
-
-[node name="Money" parent="." unique_id=218671454 instance=ExtResource("3_8j444")]

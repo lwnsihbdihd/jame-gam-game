@@ -22,6 +22,7 @@ func _ready() -> void:
 	player_team = Global.player_team
 	player_2_team = Global.player_2_team
 	player_2_type = Global.player_2_type
+
 	_connect_pieces()
 
 func dot() -> Node2D:
@@ -165,9 +166,8 @@ func show_moves(piece: Node) -> void:
 	if selected_piece == piece:
 		selected_piece = null
 		return
-	
+
 	selected_piece = piece
-	
 	if piece.type == Global.PIECE_TYPES.ROOK or piece.type == Global.PIECE_TYPES.BISHOP or piece.type == Global.PIECE_TYPES.QUEEN:
 		for dir in direction:
 			var new_pos = pos + dir
@@ -212,8 +212,7 @@ func show_moves(piece: Node) -> void:
 			
 			if not board.is_outside_board(new_pos):
 				var target = board.get_piece_at_pos(new_pos)
-				
-				if target.type == Global.PIECE_TYPES.EMPTY or not target.team == piece.team:
+				if target.type == Global.PIECE_TYPES.EMPTY or target.team != piece.team:
 					dot().position = board.get_global_pos(new_pos)
 		
 		if piece.type == Global.PIECE_TYPES.KING and piece.team == player_team:

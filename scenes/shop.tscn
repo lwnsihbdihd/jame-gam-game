@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://u3dwllmpx7y2"]
+[gd_scene format=3 uid="uid://bmxy8st0lhyrs"]
 
-[ext_resource type="PackedScene" uid="uid://dlgoj4ce8h47" path="res://scenes/shop_window.tscn" id="1_lx5au"]
+[ext_resource type="PackedScene" uid="uid://deoef47nerb3i" path="res://scenes/shop_window.tscn" id="1_lx5au"]
 
 [node name="Shop" type="Control" unique_id=1559565354]
 layout_mode = 3
