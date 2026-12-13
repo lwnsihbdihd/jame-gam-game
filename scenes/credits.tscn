@@ -18,26 +18,27 @@ stretch_mode = 1
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=241529694]
 offset_right = 1136.0
-offset_bottom = 496.0
+offset_bottom = 576.0
 theme_override_font_sizes/normal_font_size = 46
 bbcode_enabled = true
-text = "[color=black][font_size=46][b]Programming[/b][/font_size][/color]
-[font_size=30]Miles Gilbert (retopro29)
-Harvey Jiang[/font_size]
-[color=STEEL_BLUE  ][font_size=46][b]Art[/b][/font_size][/color]
-[font_size=30]Kyle Lu
+text = "[color=black][font_size=44][b]Programming[/b][/font_size][/color]
+[font_size=28]retropro29
+Lwnsihbdihd[/font_size]
+[color=STEEL_BLUE  ][font_size=44][b]Art[/b][/font_size][/color]
+[font_size=28]Kyle Lu
 Jerry Lin[/font_size]
-[font_size=46][wave amp=34 freq=4][b][color=crimson]M[/color][color=mediumspringgreen]u[/color][color=TURQUOISE ]s[/color][color=violet]i[/color][color=maroon]c[/color][/b][/wave][/font_size]
-[font_size=30]Miles Gilbert (retropro29)[/font_size]
-[font_size=10]sorry for the cooked music[/font_size]"
+[font_size=44][wave amp=34 freq=4][b][color=crimson]M[/color][color=mediumspringgreen]u[/color][color=TURQUOISE ]s[/color][color=violet]i[/color][color=maroon]c[/color][/b][/wave][/font_size]
+[font_size=28]retropro29[/font_size]
+[color=red][font_size=44][b]Sfx[/b][/font_size][/color]
+[font_size=28]3rr0r404w4sn0tf0und-sys[/font_size]"
 horizontal_alignment = 1
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=1251914408]
-offset_left = 432.0
-offset_top = 512.0
-offset_right = 816.0
-offset_bottom = 640.0
-scale = Vector2(0.75, 0.75)
+offset_left = 480.0
+offset_top = 576.0
+offset_right = 864.0
+offset_bottom = 704.0
+scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("3_2fbfq")
 stretch_mode = 4
 
