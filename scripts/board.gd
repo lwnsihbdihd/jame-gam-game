@@ -2,8 +2,6 @@ extends Node
 @onready var squares: Node2D = $"../Squares"
 @onready var chess_main: Node2D = $".."
 
-var board_pos: Vector2
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass
@@ -38,7 +36,7 @@ func get_piece_at_pos(pos: Vector2) -> Node2D:
 func is_piece_at_pos(pos: Vector2) -> bool:
 	var ans: bool
 	for square in squares.get_children():
-		if get_board_pos(square.position) == pos and (not square.type == square.PIECE_TYPES.EMPTY):
+		if get_board_pos(square.position) == pos and (not square.type == Global.PIECE_TYPES.EMPTY):
 			ans = true
 		else:
 			ans = false
