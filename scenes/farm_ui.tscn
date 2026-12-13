@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://drcnjulvdup1e"]
+
+[ext_resource type="PackedScene" uid="uid://baqrdrtb6qpu5" path="res://scenes/crop_select.tscn" id="1_qxj0q"]
+[ext_resource type="PackedScene" uid="uid://bdyv07b1l0khh" path="res://scenes/enable_farm_action.tscn" id="2_5uxkj"]
+[ext_resource type="Texture2D" uid="uid://h1w3vsgfg1g1" path="res://assets/images/farm/carrot.png" id="2_pq8xa"]
+[ext_resource type="Texture2D" uid="uid://cxo1sy42e8dpx" path="res://assets/images/farm/blueberry.png" id="3_8hnkm"]
+[ext_resource type="PackedScene" uid="uid://d3mfkb0hrfj3j" path="res://scenes/money.tscn" id="3_8j444"]
+[ext_resource type="Texture2D" uid="uid://bojjkqeqi3nel" path="res://assets/images/farm/scythe.png" id="3_gxn6k"]
+[ext_resource type="Texture2D" uid="uid://dun6gs5y4xoxu" path="res://assets/images/farm/watering_can.png" id="4_b6gy8"]
+[ext_resource type="Texture2D" uid="uid://ooyv3nt8mf3k" path="res://assets/images/farm/strawberry.png" id="4_esg8d"]
+[ext_resource type="Texture2D" uid="uid://duewd64jn108c" path="res://assets/images/farm/pumpkin.png" id="5_mx2p8"]
+
+[node name="Farm UI" type="CanvasLayer" unique_id=531857020]
+
+[node name="Carrot" parent="." unique_id=769296183 instance=ExtResource("1_qxj0q")]
+offset_left = 816.0
+offset_top = 576.0
+offset_right = 880.0
+offset_bottom = 640.0
+crop_type = 1
+crop_name = "Carrot"
+crop_icon = ExtResource("2_pq8xa")
+
+[node name="Blueberry" parent="." unique_id=777354743 instance=ExtResource("1_qxj0q")]
+offset_left = 896.0
+offset_top = 576.0
+offset_right = 960.0
+offset_bottom = 640.0
+crop_type = 2
+crop_name = "Blueberry"
+crop_icon = ExtResource("3_8hnkm")
+
+[node name="Strawberry" parent="." unique_id=1132931734 instance=ExtResource("1_qxj0q")]
+offset_left = 976.0
+offset_top = 576.0
+offset_right = 1040.0
+offset_bottom = 640.0
+crop_type = 3
+crop_name = "Strawberry"
+crop_icon = ExtResource("4_esg8d")
+
+[node name="Pumpkin" parent="." unique_id=1021746801 instance=ExtResource("1_qxj0q")]
+offset_left = 1056.0
+offset_top = 576.0
+offset_right = 1120.0
+offset_bottom = 640.0
+crop_type = 4
+crop_name = "Pumpkin"
+crop_icon = ExtResource("5_mx2p8")
+
+[node name="EnableSell" parent="." unique_id=1343650411 instance=ExtResource("2_5uxkj")]
+offset_left = 1088.0
+offset_right = 1152.0
+offset_bottom = 64.0
+action = "Sell"
+action_name = "Sell"
+action_icon = ExtResource("3_gxn6k")
+
+[node name="EnableWatering" parent="." unique_id=1507273002 instance=ExtResource("2_5uxkj")]
+offset_left = 1008.0
+offset_right = 1072.0
+offset_bottom = 64.0
+action = "Water"
+action_name = "Water"
+action_icon = ExtResource("4_b6gy8")
+
+[node name="Money" parent="." unique_id=218671454 instance=ExtResource("3_8j444")]

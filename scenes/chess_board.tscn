@@ -10,7 +10,7 @@ size = Vector2(128, 128)
 script = ExtResource("1_mvo63")
 
 [node name="Board" type="Area2D" parent="." unique_id=215661709]
-z_index = -999
+z_index = -990
 
 [node name="Sprite" type="Sprite2D" parent="Board" unique_id=449014965]
 texture = ExtResource("2_mfmjd")
