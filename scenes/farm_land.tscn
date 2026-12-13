@@ -179,15 +179,15 @@ scale_amount_max = 3.0
 color = Color(0.9108696, 2.0455568e-06, 5.7756904e-07, 1)
 
 [node name="CarrotTimer" type="Timer" parent="." unique_id=1242678325]
-wait_time = 4.0
+wait_time = 2.0
 one_shot = true
 
 [node name="BlueberryTimer" type="Timer" parent="." unique_id=1011860701]
-wait_time = 6.0
+wait_time = 4.0
 one_shot = true
 
 [node name="StrawberryTimer" type="Timer" parent="." unique_id=722614046]
-wait_time = 5.0
+wait_time = 6.0
 one_shot = true
 
 [node name="PumkinTimer" type="Timer" parent="." unique_id=1370817917]

@@ -51,17 +51,17 @@ var plant_selected := PlantType.NONE
 
 var farm_action = "None"
 
-const CARROT_PRICE = 100
-const CARROT_SELL = 150
+const CARROT_PRICE = 75
+const CARROT_SELL = 125
 
-const BLUEBERRY_PRICE = 100
-const BLUEBERRY_SELL = 150
+const BLUEBERRY_PRICE = 150
+const BLUEBERRY_SELL = 225
 
-const STRAWBERRY_PRICE = 100
-const STRAWBERRY_SELL = 150
+const STRAWBERRY_PRICE = 300
+const STRAWBERRY_SELL = 450
 
-const PUMPKIN_PRICE = 100
-const PUMPKIN_SELL = 150
+const PUMPKIN_PRICE = 500
+const PUMPKIN_SELL = 750
 
 const PAWN_PRICE = 200
 const KIGHT_PRICE = 500
