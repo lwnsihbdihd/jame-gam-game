@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://d0bdjy87ga5vn"]
+
+[ext_resource type="Script" uid="uid://c6nnmam4fghoy" path="res://scripts/farm_grid.gd" id="1_g63sd"]
+
+[node name="FarmGrid" type="Node2D" unique_id=660727257]
+position = Vector2(512, 320)
+script = ExtResource("1_g63sd")

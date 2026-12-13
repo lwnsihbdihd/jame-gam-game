@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d3mfkb0hrfj3j"]
+
+[ext_resource type="Script" uid="uid://d4n4fujgg6tvh" path="res://scripts/money.gd" id="1_v42d4"]
+[ext_resource type="FontFile" uid="uid://dgda81h2yacia" path="res://assets/fonts/PixelGame-R9AZe.otf" id="2_dia0j"]
+
+[node name="Money" type="Control" unique_id=218671454]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("1_v42d4")
+
+[node name="Label" type="Label" parent="." unique_id=2140383719]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("2_dia0j")
+theme_override_font_sizes/font_size = 32
