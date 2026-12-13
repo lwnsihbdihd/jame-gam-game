@@ -4,6 +4,11 @@ extends Node
 @onready var squares: Node2D = $Squares
 @onready var dots: Node2D = %Dots
 
+@onready var shop: Control = self.get_parent().get_node("Shop")
+@onready var shop_windows: Array = shop.get_node("ScrollContainer/VBoxContainer").get_children()
+var selected_shop_item
+var is_placing_piece: bool = false
+
 var selected_piece: Node2D
 var can_castle_king_side: bool = true
 var can_castle_queen_side: bool = true
@@ -18,6 +23,9 @@ var is_ai_thinking: bool
 var moved_team
 var current_turn: Global.PIECE_TEAM
 
+var game_over: bool = false
+var winner
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	player_team = Global.player_team
@@ -28,6 +36,38 @@ func _ready() -> void:
 	
 	$PlayerTimer.start()
 	_connect_pieces()
+	_connect_shop_windows()
+	for square in squares.get_children():
+		if square.type == Global.PIECE_TYPES.EMPTY:
+			square.empty_selected.connect(place_piece)
+
+func _connect_shop_windows() -> void:
+	for item in shop_windows:
+		print(item)
+		item.shop_item_selected.connect(_on_shop_select)
+
+func _on_shop_select(item) -> void:
+	delete_dots()
+	selected_piece = null
+	selected_shop_item = item
+	is_placing_piece = true
+
+func place_piece(square: Node2D) -> void:
+	if not is_placing_piece or selected_shop_item == null or game_over or is_ai_thinking or is_promoting or not square.type == Global.PIECE_TYPES.EMPTY or Global.money < selected_shop_item.price:
+		return
+	print(square.board_pos.y)
+	if square.board_pos.y >= 4:
+		return
+	Global.remove_money(selected_shop_item.price)
+	square.type = selected_shop_item.type
+	square.team = player_team
+	square.set_sprite()
+	square.set_team()
+	if not square.is_connected("piece_selected", _on_piece_select):
+		square.piece_selected.connect(_on_piece_select)
+	is_placing_piece = false
+	selected_shop_item = null
+	
 
 func dot() -> Node2D:
 	var dot_node = load("res://scenes/dot.tscn").instantiate()
@@ -37,6 +77,8 @@ func dot() -> Node2D:
 	return dot_node
 
 func _show_promote(piece: Node2D) -> void:
+	if game_over:
+		return
 	is_promoting = true
 	var promote_interface = load("res://scenes/promotion_selection.tscn").instantiate()
 	add_child(promote_interface)
@@ -49,14 +91,18 @@ func _show_promote(piece: Node2D) -> void:
 
 func promote(selection: Node2D) -> void:
 	var piece = promoted_piece
+	self.get_node("Promote Interface").queue_free()
 	piece.type = selection.type
 	piece.set_sprite()
 	piece.set_team()
 	promoted_piece = null
 	selected_piece = null
 	is_promoting = false
-	_switch_turn()
-	self.get_node("Promote Interface").queue_free()
+
+	if not game_over:
+	  _switch_turn()
+	  self.get_node("Promote Interface").queue_free()
+
 
 func delete_dots() -> void:
 	for d in dots.get_children():
@@ -69,17 +115,25 @@ func _connect_pieces() -> void:
 			square.piece_selected.connect(_on_piece_select)
 
 func _on_piece_select(piece: Node) -> void:
-	if is_ai_thinking:
+	if is_ai_thinking or is_promoting or game_over:
 		return
 	if piece.type == Global.PIECE_TYPES.EMPTY:
 		return
 	if piece.team != current_turn:
 		return
+  selected_shop_item = null
+	is_placing_piece = false
 	show_moves(piece)
 
 func ai_move() -> void:
+	if is_promoting or game_over:
+		return
+	var moved: bool = false
 	is_ai_thinking = true
-	await get_tree().create_timer(0.5).timeout  # small pause
+	await get_tree().create_timer(randf_range(1, 5)).timeout
+	if is_promoting or game_over:
+		is_ai_thinking = false
+		return
 	var pieces: Array = []
 	for square in squares.get_children():
 		if square.type != Global.PIECE_TYPES.EMPTY and square.team == player_2_team:
@@ -92,7 +146,11 @@ func ai_move() -> void:
 		if options.is_empty():
 			continue
 		move_piece(options.pick_random())
+		moved = true
 		break
+	if not moved:
+		delete_dots()
+		selected_piece = null
 	is_ai_thinking = false
 	if current_turn == player_2_team:
 		_switch_turn()
@@ -101,7 +159,7 @@ func move_piece(destination: Node2D) -> void:
 	var piece = selected_piece
 	var dest: Node2D = board.get_piece_at_pos(board.get_board_pos(destination.position))
 	
-	if selected_piece == null or dest == selected_piece:
+	if selected_piece == null or dest == selected_piece or game_over:
 		return
 	if piece.team == player_team:
 		if not dest.piece_selected.is_connected(_on_piece_select):
@@ -110,11 +168,8 @@ func move_piece(destination: Node2D) -> void:
 		dest.piece_selected.disconnect(_on_piece_select)
 	
 	moved_team = piece.team
-	
-	if piece.type == Global.PIECE_TYPES.PAWN and board.get_board_pos(dest.position).y == 8 and piece.team == player_team:
-		promoted_piece = dest
-		_show_promote(promoted_piece)
-	
+	var was_pawn = piece.type == Global.PIECE_TYPES.PAWN
+
 	if piece.type == Global.PIECE_TYPES.KING and piece.team == player_team:
 		can_castle_king_side = false
 		can_castle_queen_side = false
@@ -129,22 +184,35 @@ func move_piece(destination: Node2D) -> void:
 			rook_from.team = Global.PIECE_TEAM.NEUTRAL
 			rook_to.set_sprite(); rook_to.set_team()
 			rook_from.set_sprite(); rook_from.set_team()
-			rook_to.piece_selected.connect.call_deferred(_on_piece_select)
+			if not rook_to.is_connected("piece_selected", _on_piece_select):
+				rook_to.piece_selected.connect.call_deferred(_on_piece_select)
 			rook_from.piece_selected.disconnect(_on_piece_select)
-	if piece.type == Global.PIECE_TYPES.ROOK:
-		if board.get_board_pos(piece.position) == Vector2(8, board.get_board_pos(piece.position).y):
+			if not rook_from.is_connected("empty_selected", place_piece):
+				rook_from.empty_selected.connect.call_deferred(place_piece)
+	if piece.type == Global.PIECE_TYPES.ROOK and piece.team == player_team and piece.board_pos.y == 1:
+		if piece.board_pos == Vector2(8, piece.board_pos.y):
 			can_castle_king_side = false
-		elif board.get_board_pos(piece.position) == Vector2(1, board.get_board_pos(piece.position).y):
+		elif piece.board_pos == Vector2(1, piece.board_pos.y):
 			can_castle_queen_side = false
 	if dest.type == Global.PIECE_TYPES.KING:
 		if dest.team == player_team:
-			print("ai wins")
+			winner = "ai"
+			game_over = true
 		if not dest.team == player_team:
-			print("player wins")
+			winner = "player"
+			game_over = true
 	dest.type = piece.type
 	dest.team = piece.team
 	piece.type = Global.PIECE_TYPES.EMPTY
 	piece.team = Global.PIECE_TEAM.NEUTRAL
+	var promoting: bool = was_pawn and moved_team == player_team and dest.board_pos.y == 8
+	if promoting and not game_over:
+		promoted_piece = dest
+		_show_promote(dest)
+	if not piece.is_connected("empty_selected", place_piece):
+		piece.empty_selected.connect(place_piece)
+	if was_pawn and not moved_team == player_team and dest.board_pos.y == 1:
+		dest.type = Global.PIECE_TYPES.QUEEN
 	dest.set_sprite()
 	dest.set_team()
 	piece.set_sprite()
@@ -152,7 +220,8 @@ func move_piece(destination: Node2D) -> void:
 	
 	delete_dots()
 	selected_piece = null
-	if not is_promoting:
+
+	if moved_team == player_team and not promoting and not game_over:
 		_switch_turn()
 
 func _is_path_clear(pos: Vector2, offset: Array) -> bool:

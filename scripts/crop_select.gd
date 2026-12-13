@@ -26,7 +26,7 @@ func _ready() -> void:
 			price = Global.PUMPKIN_PRICE
 
 
-func _on_money_changed(new_money):
+func _on_money_changed(_new_money):
 	if price == null:
 		return
 
@@ -37,7 +37,7 @@ func _on_money_changed(new_money):
 		style.bg_color = Color.from_hsv(0.1, 0.1, 0.1, 0.6)
 		self_modulate = Color.WHITE
 
-func _on_new_plant_selected_changed(new_plant_selected):
+func _on_new_plant_selected_changed(_new_plant_selected):
 	if crop_type == Global.plant_selected:
 		style.set_border_width_all(3)
 		style.border_color = Color.WHITE

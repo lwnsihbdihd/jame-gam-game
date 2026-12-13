@@ -2,6 +2,9 @@ extends Control
 
 @onready var label: Label = $Label
 
-#TODO: MAKE THIS UPDATE WHEN MONEY CHANGES FOR EFFICIENCY
-func _process(delta: float) -> void:
+func _ready() -> void:
+	Global.money_changed.connect(_on_money_changed)
+	label.text = str(Global.money)
+
+func _on_money_changed(_new_money) -> void:
 	label.text = str(Global.money)

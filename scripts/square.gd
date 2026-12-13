@@ -4,6 +4,7 @@ extends Node2D
 @onready var board: Node2D = $"../../Chess Board"
 
 signal piece_selected
+signal empty_selected
 
 # board pos refers to the position of the piece using the columns/rows
 var board_pos: Vector2
@@ -65,3 +66,5 @@ func set_team() -> void:
 func _on_piece_clicked(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if event is InputEventMouseButton and event.pressed:
 		piece_selected.emit(self)
+		if type == Global.PIECE_TYPES.EMPTY:
+			empty_selected.emit(self)
