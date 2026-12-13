@@ -19,7 +19,7 @@ func _ready() -> void:
 	$LockedOverlay.show()
 	$LockedOverlay/Price.text = str(price)
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if not plant_growing:
 		plant = Global.plant_selected
 		
@@ -30,7 +30,7 @@ func _process(delta: float) -> void:
 		$AnimatedSprite2D.frame = 0
 
 #Detects when clicked
-func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int):
+func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int):
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 			if is_locked:
